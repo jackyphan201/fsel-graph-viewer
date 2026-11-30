@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:21:17.701Z",
+  "updated_at": "2026-11-30T02:14:57.129Z",
   "successful_scan_watermark": "2026-11-27T08:02:33.316Z",
   "initial_baseline": "2026-10-20T00:00:00+07:00",
   "connector_timezone": "unconfirmed",
@@ -2067,19 +2067,30 @@
     ]
   },
   "last_run": {
-    "started_at": "2026-11-29T03:21:07.643Z",
-    "completed_at": "2026-11-29T03:21:17.701Z",
-    "status": "source_access_denied",
-    "errors": [
-      "Jira HTTP 403",
-      "Confluence HTTP 403"
-    ],
-    "jira_pagination_complete": false,
-    "wiki_pagination_complete": false,
+    "started_at": "2026-11-30T02:14:39.103Z",
+    "completed_at": "2026-11-30T02:14:57.129Z",
+    "status": "incomplete_verification",
+    "jira_pagination_complete": true,
+    "wiki_pagination_complete": true,
+    "jira_search_count": 57,
+    "wiki_search_count": 4,
+    "scan_lower_bound": "2026-11-26 00:00",
     "watermark_preserved": "2026-11-27T08:02:33.316Z",
     "pending_pages_preserved": 8,
     "graph_changed": false,
-    "deployment": "Not verified; graph unchanged",
-    "graph_read_limitation": "GitHub connector returned empty content with blob SHA; graph preserved untouched"
+    "errors": [
+      "GitHub fetch_file returned empty graph content; baseline integrity could not be validated"
+    ],
+    "remaining_work": [
+      "Read Jira details and 4 candidate pages plus 8 pending pages",
+      "Validate graph baseline and catalog before metadata publication"
+    ],
+    "candidate_page_ids": [
+      "110986053",
+      "110986078",
+      "110986213",
+      "110986221"
+    ],
+    "deployment": "Not verified; graph unchanged"
   }
 }
