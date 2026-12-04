@@ -1,0 +1,163 @@
+{
+  "started_at": "2026-12-04T06:02:07.044Z",
+  "status": "partial",
+  "jira_search_count": 128,
+  "wiki_search_count": 5,
+  "search_pagination_complete": true,
+  "pending_retried": 7,
+  "empty_pages": [
+    "85860577",
+    "85860950",
+    "110985436",
+    "110985979"
+  ],
+  "gaps": [
+    "New issue detail, product scope and task-document linkage verification incomplete",
+    "Wiki revisions require renewed content comparison"
+  ],
+  "watermark_advanced": false,
+  "graph_changed": false,
+  "candidates": [
+    {
+      "key": "FSLP-1859",
+      "title": "[LMS][Mob] Ẩn phần xem kết quả điểm thi trên MOB",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1860",
+      "title": "[LMS][Tester] Ẩn phần xem kết quả điểm thi trên MOB",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1861",
+      "title": "[BE] [Product] [Web] [LMS] hệ thống chưa làm tròn điểm sau khi học sinh làm bài xong",
+      "status": "In Review"
+    },
+    {
+      "key": "FSLP-1862",
+      "title": "[LMS Admin] [BA] Thống kê báo cáo",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1863",
+      "title": "[LMS][BE] Viết Tool Chấm lại Speaking Thi + Xuất báo cáo ca thi",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1864",
+      "title": "[BA] Clear yêu cầu, tạo document",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1865",
+      "title": "[LMS][DESIGN] Tạo Interaction và Animation cho Button \"Nộp bài\"",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1866",
+      "title": "[FSEL GAME] Vẽ bổ sung background, cốt truyện cho Area 1",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1867",
+      "title": "Tạo mới/Update tiến độ học sinh theo tuần",
+      "status": "In Analysis"
+    },
+    {
+      "key": "FSLP-1868",
+      "title": "Cập nhật các chỉnh sửa thay đổi nhỏ trong tháng 12",
+      "status": "In Development"
+    },
+    {
+      "key": "FSLP-1869",
+      "title": "[LMS][FE] Scroll dạng Matching type 2, Drag&drop(Pic) đang khó kéo",
+      "status": "Ready for Testing"
+    },
+    {
+      "key": "FSLP-1870",
+      "title": "[LMS][Web/Mobile] Tích hợp cảnh báo bài nói nghi dùng AI vào Class Forum Speaking",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1871",
+      "title": "[Production] [Mobile] [Sentry] ArgumentError: RangeError (length): Invalid value: Valid value range is empty: 7",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1872",
+      "title": "[LMS ADMIN] Xuất dữ liệu file i18n của Mob",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1873",
+      "title": "[Production] [Mobile] [Sentry] HttpException: Invalid statusCode: 402, uri = https://firebasestorage.googleapis…",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-1874",
+      "title": "[Production] [Mobile] [Sentry] DioException [unknown]: null Error: Null check operator used on a null value",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1875",
+      "title": "Điều chỉnh điểm chiến sĩ TTH Quân khu 1 trên hệ thống",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1876",
+      "title": "[LMS] Ẩn thông tin thanh toán",
+      "status": "In Development"
+    },
+    {
+      "key": "FSLP-1878",
+      "title": "[LMS][Tester] Ẩn thông tin thanh toán",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1877",
+      "title": "[LMS][FE] Ẩn thông tin thanh toán",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1879",
+      "title": "[LMS][FE] Giấy chứng nhận tải xuống đang bị mất khung, chỉ hiện nội dung chữ",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1880",
+      "title": "[LMS] Họp CSO sửa luồng import học sinh + uat tính năng i18n",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1881",
+      "title": "[LMS][BA] Nghiên cứu cách xuất dữ liệu file i18n cho mobile",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1882",
+      "title": "[LMS][BA] Class Forum Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1883",
+      "title": "[LMS ADMIN][DESIGN] Tạo mới/Update tiến độ học sinh theo tuần",
+      "status": "Pending"
+    },
+    {
+      "key": "FSLP-1884",
+      "title": "[LMS Admin] Thêm Popup",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1885",
+      "title": "[LMS Admin] Tiến độ học tập báo cáo AI tuần",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-1886",
+      "title": "[LMS Admin][FE] Lỗi hiển thị nhận xét và chưa hiển thị khung nhận xét",
+      "status": "Ready for Development"
+    }
+  ],
+  "deployment": "unverified"
+}
