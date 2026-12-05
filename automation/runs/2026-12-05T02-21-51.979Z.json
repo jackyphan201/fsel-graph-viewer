@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-12-05T02:21:51.979Z",
+  "status": "blocked_source_access",
+  "errors": [
+    "Jira search HTTP 403: service account read access denied",
+    "Confluence search HTTP 403: service account read access denied"
+  ],
+  "canonical_files_read": [
+    "docs/automation-memory.md",
+    "automation/state.json",
+    "data/graph.json"
+  ],
+  "graph_changed": false,
+  "watermark_advanced": false,
+  "pending_preserved": true,
+  "deployment_verified": false
+}
