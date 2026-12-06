@@ -1,0 +1,30 @@
+{
+  "started_at": "2026-12-06T02:14:13.264Z",
+  "status": "blocked_source_access",
+  "sources": {
+    "jira": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Error executing tool jira_search_issues: Jira denied access (HTTP 403). Check the service account's read permissions."
+        }
+      ],
+      "isError": true
+    },
+    "confluence": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Error executing tool confluence_search_pages: Confluence denied access (HTTP 403). Check the service account's read permissions."
+        }
+      ],
+      "isError": true
+    }
+  },
+  "successful_scan_watermark": "2026-11-27T08:02:33.316Z",
+  "graph_changed": false,
+  "state_changed": false,
+  "pending_preserved": true,
+  "deployment": "unverified",
+  "next_action": "Restore service-account read access for Jira and Confluence"
+}
