@@ -1,0 +1,2700 @@
+{
+  "started_at": "2026-12-18T02:15:25.823Z",
+  "status": "partial",
+  "jira_count": 614,
+  "wiki_count": 13,
+  "search_pagination_complete": true,
+  "verification_complete": false,
+  "watermark_preserved": "2026-11-27T08:02:33.316Z",
+  "gaps": [
+    "Jira detail/product scope and implementation linkage not verified; no new graph edges published",
+    "Some Confluence bodies empty or bounded; watermark retained"
+  ],
+  "candidates": [
+    {
+      "key": "FSLP-1842",
+      "title": "Game Dungeon of Doom",
+      "status": "In Analysis"
+    },
+    {
+      "key": "FSLP-1850",
+      "title": "[BA] Tìm hiểu task",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1858",
+      "title": "[LMS] Ẩn phần xem kết quả điểm thi trên MOB",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1859",
+      "title": "[LMS][Mob] Ẩn phần xem kết quả điểm thi trên MOB",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1860",
+      "title": "[LMS][Tester] Ẩn phần xem kết quả điểm thi trên MOB",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1861",
+      "title": "[BE] [Product] [Web] [LMS] hệ thống chưa làm tròn điểm sau khi học sinh làm bài xong",
+      "status": "Ready for Testing"
+    },
+    {
+      "key": "FSLP-1862",
+      "title": "[LMS Admin] [BA] Thống kê báo cáo",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1863",
+      "title": "[LMS][BE] Viết Tool Chấm lại Speaking Thi + Xuất báo cáo ca thi",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1864",
+      "title": "[BA] Clear yêu cầu, tạo document",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1865",
+      "title": "[LMS][DESIGN] Tạo Interaction và Animation cho Button \"Nộp bài\"",
+      "status": "Ready for Review"
+    },
+    {
+      "key": "FSLP-1866",
+      "title": "[FSEL GAME] Vẽ bổ sung background, cốt truyện cho Area 1",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1867",
+      "title": "Tạo mới/Update tiến độ học sinh theo tuần",
+      "status": "In Design"
+    },
+    {
+      "key": "FSLP-1868",
+      "title": "Cập nhật các chỉnh sửa thay đổi nhỏ trong tháng 12",
+      "status": "In Development"
+    },
+    {
+      "key": "FSLP-1869",
+      "title": "[LMS][FE] Scroll dạng Matching type 2, Drag&drop(Pic) đang khó kéo",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1870",
+      "title": "[LMS][Web/Mobile] Tích hợp cảnh báo bài nói nghi dùng AI vào Class Forum Speaking",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-1871",
+      "title": "[Production] [Mobile] [Sentry] ArgumentError: RangeError (length): Invalid value: Valid value range is empty: 7",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1872",
+      "title": "[LMS ADMIN] Xuất dữ liệu file i18n của Mob",
+      "status": "Ready for Testing"
+    },
+    {
+      "key": "FSLP-1873",
+      "title": "[Production] [Mobile] [Sentry] HttpException: Invalid statusCode: 402, uri = https://firebasestorage.googleapis…",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1874",
+      "title": "[Production] [Mobile] [Sentry] DioException [unknown]: null Error: Null check operator used on a null value",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1875",
+      "title": "[LMS-Portal]Điều chỉnh điểm chiến sĩ TTH Quân khu 1 trên hệ thống",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1876",
+      "title": "[LMS] Ẩn thông tin thanh toán",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1877",
+      "title": "[LMS][FE] Ẩn thông tin thanh toán",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1878",
+      "title": "[LMS][Tester] Ẩn thông tin thanh toán",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1879",
+      "title": "[LMS][FE] Giấy chứng nhận tải xuống đang bị mất khung, chỉ hiện nội dung chữ",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1880",
+      "title": "[LMS] Họp CSO sửa luồng import học sinh + uat tính năng i18n",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1881",
+      "title": "[LMS][BA] Nghiên cứu cách xuất dữ liệu file i18n cho mobile",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1882",
+      "title": "[LMS][BA] Class Forum Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1883",
+      "title": "[LMS ADMIN][DESIGN] Tạo mới/Update tiến độ học sinh theo tuần",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1884",
+      "title": "[LMS Admin] Thêm Popup",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1885",
+      "title": "[LMS Admin] Nhận xét AI chưa hiển thị trên Portal",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-1886",
+      "title": "[LMS Admin][FE] Lỗi hiển thị nhận xét và chưa hiển thị khung nhận xét",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-1887",
+      "title": "[Production] [Mobile] [Sentry] SqfliteDatabaseException: DatabaseException(Error Domain=SqfliteDarwinDatabase C…",
+      "status": "In Review"
+    },
+    {
+      "key": "FSLP-1888",
+      "title": "[LMS][BE] Tối ưu và cải tiến hiệu năng 1 số API",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1889",
+      "title": "[FSEL CAMPUS] Họp cùng CSO nhận feedback thay đổi luồng thêm học sinh hiện tại",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1890",
+      "title": "[LMS][DESIGN] Tạo Animation và State Machine cho bộ icon kỹ năng tiếng Nhật",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1891",
+      "title": "[FSEL GAME] Làm motion cho các trang Story Onboarding",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1892",
+      "title": "[Production] [Mobile] [Sentry] DioException [unknown]: null Error: DioException [bad response]: status 401",
+      "status": "In Review"
+    },
+    {
+      "key": "FSLP-1893",
+      "title": "[Production] [Mobile] [Sentry] PlatformException(video_player, Invalid URI, null, null)",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-1894",
+      "title": "[Production] [Mobile] [Sentry] StateError: Bad state: Too many elements",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1895",
+      "title": "[BUG] Cấu hình sai đáp án dạng Gap fill (Score by gap) khiến hệ thống chấm sai điểm",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1896",
+      "title": "[BE] Gán Role cho giáo viên khi tạo tài khoản",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1897",
+      "title": "[FE] Gán Role cho giáo viên khi tạo tài khoản",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1898",
+      "title": "[Tester] Gán Role cho giáo viên khi tạo tài khoản",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1899",
+      "title": "[Production] [BE] [LMS] login báo sai mật khẩu khi redirect_url là hệ thống Exam",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1900",
+      "title": "[LMS Portal][BA] Test chức năng nhận xét AI tuần trên portal",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1901",
+      "title": "[Dashboard Campus] Biểu đồ học sinh chậm tiến độ hiển thị dữ liệu tại mốc tuần hiện tại chưa hoàn tất",
+      "status": "UAT Done"
+    },
+    {
+      "key": "FSLP-1902",
+      "title": "[Production] [Mobile] [Sentry] GeneralError: Cannot send data if the connection is not in the 'Connected' State…",
+      "status": "In Review"
+    },
+    {
+      "key": "FSLP-1903",
+      "title": "[LMS][BA] Họp refine task sprint",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1904",
+      "title": "[FSEL CAMPUS] Các thay đổi lớn với FSEL CAMPUS",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1905",
+      "title": "[FSEL CAMPUS] Luồng thêm học sinh vào Campus (yêu cầu làm PT)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1907",
+      "title": "[Tester] Verify bug prd",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1908",
+      "title": "[BA] Họp W50",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1909",
+      "title": "[Production] [FE] [LMS] Hệ thống không ghi nhận điểm khi auto sumit skill đang làm dở chưa nộp bài nhưng hết thời gian làm bài",
+      "status": "Ready for Testing"
+    },
+    {
+      "key": "FSLP-1910",
+      "title": "[BA] Tạo mới/Update tiến độ học sinh theo tuần",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1911",
+      "title": "[FSEL GAME] Vẽ nhân vật cho Area 2",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1912",
+      "title": "[LMS Landing Page][Design] Dựng Video giới thiệu cho Section Homework",
+      "status": "Ready for Review"
+    },
+    {
+      "key": "FSLP-1913",
+      "title": "Phát triển core hệ thống, xử lý yêu cầu phát sinh, hỗ trợ & vận hành",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1914",
+      "title": "Phát triển core hệ thống, xử lý yêu cầu phát sinh, hỗ trợ & vận hành",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1916",
+      "title": "[LMS ADMIN][Tester] Xuất dữ liệu file i18n của Mob",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1915",
+      "title": "[LMS ADMIN][BE] Xuất dữ liệu file i18n của Mob",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1917",
+      "title": "[Production] [FE] [LMS] Bị đen màn hình sau khi login có redirect_URL là hệ thống exam",
+      "status": "Ready for Testing"
+    },
+    {
+      "key": "FSLP-1919",
+      "title": "[LMS][Tester] Hiển thị timer, xác nhận nộp bài và tự nộp khi hết giờ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1918",
+      "title": "[LMS][Mob] Hiển thị timer, xác nhận nộp bài và tự nộp khi hết giờ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1920",
+      "title": "[LMS][Mob] Điều hướng câu hỏi và danh sách câu ở hai hướng màn hình",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1923",
+      "title": "[LMS][Tester] Hiển thị khung làm bài ngang/dọc và giữ trạng thái khi xoay",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1921",
+      "title": "[LMS][Tester] Điều hướng câu hỏi và danh sách câu ở hai hướng màn hình",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1922",
+      "title": "[LMS][Mob] Hiển thị khung làm bài ngang/dọc và giữ trạng thái khi xoay",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1926",
+      "title": "[LMS Admin][Tester] Thống kê báo cáo",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1924",
+      "title": "[LMS Admin][BE] Thống kê báo cáo",
+      "status": "Ready for Integration"
+    },
+    {
+      "key": "FSLP-1925",
+      "title": "[LMS Admin][FE] Thống kê báo cáo",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1927",
+      "title": "[LMS][BE] Cảnh báo và khóa tài khoản",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1930",
+      "title": "[LMS][Tester] Cảnh báo và khóa tài khoản",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1928",
+      "title": "[LMS][FE] Cảnh báo và khóa tài khoản",
+      "status": "Ready for Integration"
+    },
+    {
+      "key": "FSLP-1929",
+      "title": "[LMS][Mob] Cảnh báo và khóa tài khoản",
+      "status": "Pending"
+    },
+    {
+      "key": "FSLP-1931",
+      "title": "[LMS Admin Campus][BE] Cấu hình giới hạn tiến độ hoàn thành bài học",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1933",
+      "title": "[LMS Admin Campus][Tester] Cấu hình giới hạn tiến độ hoàn thành bài học",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1932",
+      "title": "[LMS Admin Campus][FE] Cấu hình giới hạn tiến độ hoàn thành bài học",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1934",
+      "title": "[LMS][BE] Cải tiến tính năng luyện đề VSTEP",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1935",
+      "title": "[LMS][FE] Cải tiến tính năng luyện đề VSTEP",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1936",
+      "title": "[LMS][Mob] Cải tiến tính năng luyện đề VSTEP",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1937",
+      "title": "[LMS][Tester] Cải tiến tính năng luyện đề VSTEP",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1938",
+      "title": "[LCMS][BE] Kết thúc khóa hoc Luồng báo cáo cuối khóa và đổi trình độ",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-1939",
+      "title": "[LCMS][FE] Kết thúc khóa hoc Luồng báo cáo cuối khóa và đổi trình độ",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-1940",
+      "title": "[LCMS][Tester] Kết thúc khóa hoc Luồng báo cáo cuối khóa và đổi trình độ",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-1941",
+      "title": "[LMS][BE] Course target hiển thị cho học sinh thuộc Campus",
+      "status": "Ready for Integration"
+    },
+    {
+      "key": "FSLP-1942",
+      "title": "[LMS][FE] Course target hiển thị cho học sinh thuộc Campus",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1944",
+      "title": "[LMS][Tester] Course target hiển thị cho học sinh thuộc Campus",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1945",
+      "title": "[LMS][BE] Kết thúc khóa hoc Luồng báo cáo cuối khóa và đổi trình độ",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1943",
+      "title": "[LMS][Mob] Course target hiển thị cho học sinh thuộc Campus",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1946",
+      "title": "[LMS][FE] Kết thúc khóa hoc Luồng báo cáo cuối khóa và đổi trình độ",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1947",
+      "title": "[LMS][Mob] Kết thúc khóa hoc Luồng báo cáo cuối khóa và đổi trình độ",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1948",
+      "title": "[LMS][Tester] Kết thúc khóa hoc Luồng báo cáo cuối khóa và đổi trình độ",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1949",
+      "title": "[LMS Admin] Review và xử lý khiếu nại cảnh báo AI Class Forum Speaking",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1951",
+      "title": "[LMS][Class Forum Speaking] Chuyển API lấy transcript + pronunciation sang FSEL STT",
+      "status": "In Development"
+    },
+    {
+      "key": "FSLP-1952",
+      "title": "[LMS][Tester] Tối ưu Upload file hệ thống qua AWS",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1953",
+      "title": "[LMS Admin Campus] Cập nhật Kết quả học tập - Nhập điểm thi bên ngoài",
+      "status": "In Development"
+    },
+    {
+      "key": "FSLP-1956",
+      "title": "[LMS Admin Campus][Tester] Cập nhật Kết quả học tập - Nhập điểm thi bên ngoài",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1954",
+      "title": "[LMS Admin Campus][BE] Cập nhật Kết quả học tập - Nhập điểm thi bên ngoài",
+      "status": "Ready for Integration"
+    },
+    {
+      "key": "FSLP-1955",
+      "title": "[LMS Admin Campus][FE] Cập nhật Kết quả học tập - Nhập điểm thi bên ngoài",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1957",
+      "title": "[LMS Admin Campus] [BA] Cập nhật Kết quả học tập - Nhập điểm thi bên ngoài",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1958",
+      "title": "[LMS-Portal]Điều chỉnh điểm chiến sĩ TTH Quân khu 1 trên hệ thống",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1959",
+      "title": "[LMS ADMIN][BA] Các tính năng phát sinh cần xử lý sau buổi họp refine cùng dev",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1960",
+      "title": "[LMS][BE] Tối ưu và cải tiến hiệu năng 1 số API",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-1961",
+      "title": "[LMS][Class Forum Speaking][BE] Chuyển API lấy transcript + pronunciation sang FSEL STT",
+      "status": "Ready for Integration"
+    },
+    {
+      "key": "FSLP-1963",
+      "title": "[LMS][Class Forum Speaking][Mob] Chuyển API lấy transcript sang FSEL STT",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1962",
+      "title": "[LMS][Class Forum Speaking][FE] Chuyển API lấy transcript sang FSEL STT",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1964",
+      "title": "[LMS][Class Forum Speaking][Tester] Chuyển API lấy transcript sang FSEL STT",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1965",
+      "title": "[LMS] Giới hạn truy cập AI Practice Gym theo tiến độ hoàn thành Unit",
+      "status": "In Design"
+    },
+    {
+      "key": "FSLP-1966",
+      "title": "[LMS] Giới hạn truy cập AI Practice Gym theo tiến độ hoàn thành Unit",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1968",
+      "title": "[LMS][Mob] Update báo cáo cuối khóa cho màn hình Home + progress",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1969",
+      "title": "[LMS][Tester] Update báo cáo cuối khóa cho màn hình Home + progress",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1971",
+      "title": "[LMS][FE] Báo cáo cuối khóa ver 1.2",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1972",
+      "title": "[LMS][Tester] Báo cáo cuối khóa ver 1.2",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1974",
+      "title": "[LMS][BE] Báo cáo cuối khóa ver 1.2",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1975",
+      "title": "[LMS][Tester] Báo cáo cuối khóa ver 1.2",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1977",
+      "title": "[LMS][Mob] Báo cáo cuối khóa ver 1.2",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1978",
+      "title": "[LMS][Tester] Báo cáo cuối khóa ver 1.2",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1979",
+      "title": "[BA] Phân tích và làm doc, WF",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1980",
+      "title": "[LMS][DESIGN] Cập nhật UI UX thông báo gói hết hạn",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1981",
+      "title": "[LMS][BE] Tối ưu và cải tiến hiệu năng 1 số API",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1982",
+      "title": "Hướng dẫn sử dụng Code học bổng TTH Giáo viên Toàn quốc",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1983",
+      "title": "[LMS][Mob] Cập nhật giao diện của bài tập Handwriting và Tracing trên LMS Mobile",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1984",
+      "title": "[LMS][Tester] Cập nhật giao diện của bài tập Handwriting và Tracing trên LMS Mobile",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1986",
+      "title": "[LMS][STT][FE] Chuyển ShortAnswerWordBase sang FSEL Speech-to-Text",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1985",
+      "title": "[LMS][STT][BE] Chuyển ShortAnswerWordBase sang FSEL Speech-to-Text",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-1988",
+      "title": "[LMS][STT][Tester] Chuyển ShortAnswerWordBase sang FSEL Speech-to-Text",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-1987",
+      "title": "[LMS][STT][Mob] Chuyển ShortAnswerWordBase sang FSEL Speech-to-Text",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1989",
+      "title": "[LMS][Class Forum Speaking][BE] Chuyển STT sang FSEL STT và dự phòng STT cũ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1990",
+      "title": "[LMS][Class Forum Speaking][BE] Chuyển chấm phát âm sang FSEL Pronunciation",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1991",
+      "title": "[Lỗi thư viện] [Pre-Product] Thư viện chưa đáp ứng yêu cầu của các chức năng speecht to text trên Mobile",
+      "status": "Testing Done"
+    },
+    {
+      "key": "FSLP-1992",
+      "title": "[Pre-Product][Mobile][iOS] Hệ thống không ghi nhận đoạn ghi âm tiếp theo nếu nghỉ giữa khoảng tầm 40s",
+      "status": "Testing Done"
+    },
+    {
+      "key": "FSLP-1993",
+      "title": "[LMS][BE] cập nhật model AI từ GPT-5 mini Sang gpt-6.1-terra (Reasoning: Low)",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1994",
+      "title": "[LMS][STT][BE] AI Practice Gym / Talk with Techie – Chuyển sang FSEL",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-1997",
+      "title": "[LMS][STT][Tester] AI Practice Gym / Talk with Techie – Chuyển sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-1995",
+      "title": "[LMS][STT][FE] AI Practice Gym / Talk with Techie – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1996",
+      "title": "[LMS][STT][Mob] AI Practice Gym / Talk with Techie – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1999",
+      "title": "[LMS][STT][FE] Short Answer Word Count ghi âm – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-1998",
+      "title": "[LMS][STT][BE] Short Answer Word Count ghi âm – Chuyển sang FSEL",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-2000",
+      "title": "[LMS][STT][Mob] Short Answer Word Count ghi âm – Chuyển sang FSEL",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2001",
+      "title": "[LMS][STT][Tester] Short Answer Word Count ghi âm – Chuyển sang FSEL",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2002",
+      "title": "[LMS][Mob] Sau khi ấn cấp giấy chứng nhận thì vẫn chỉnh sửa được giấy chứng",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2003",
+      "title": "[LMS][BE] Luyện đề VSTEP Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Ready for Integration"
+    },
+    {
+      "key": "FSLP-2006",
+      "title": "[LMS][Tester] Luyện đề VSTEP Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2007",
+      "title": "[LMS][STT][BE] Thi CK-GK Short Answer Speaking – Chuyển sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2004",
+      "title": "[LMS][FE] Luyện đề VSTEP Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2005",
+      "title": "[LMS][Mob] Luyện đề VSTEP Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2010",
+      "title": "[LMS][STT][Tester] Thi CK-GK Short Answer Speaking – Chuyển sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2008",
+      "title": "[LMS][STT][FE] Thi CK-GK Short Answer Speaking – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2009",
+      "title": "[LMS][STT][Mob] Thi CK-GK Short Answer Speaking – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2011",
+      "title": "[LCMS][STT][BE] Soạn Short Answer bằng ghi âm – Chuyển sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2012",
+      "title": "[LCMS][STT][FE] Soạn Short Answer bằng ghi âm – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2013",
+      "title": "[LCMS][STT][Tester] Soạn Short Answer bằng ghi âm – Chuyển sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2015",
+      "title": "[LMS][FE] Mock Test Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2014",
+      "title": "[LMS][BE] Mock Test Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-2017",
+      "title": "[LMS][Tester] Mock Test Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2016",
+      "title": "[LMS][Mob] Mock Test Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2020",
+      "title": "[Placement Test Speaking][Tester] Chuyển STT và chấm phát âm Teacher sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2018",
+      "title": "[Placement Test Speaking][BE] Chuyển STT và chấm phát âm Teacher sang FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2019",
+      "title": "[Placement Test Speaking][FE] Chuyển STT và chấm phát âm Teacher sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2021",
+      "title": "[LCMS] Homework khi báo lỗi 400 vẫn thông báo save thành công",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2022",
+      "title": "[BA] Tạo tài liệu HDSD",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2023",
+      "title": "[LMS][LMS Admin][Update] Cập nhật logic kiểm tra cấu hình AI Report theo OriginalId",
+      "status": "Ready for Testing"
+    },
+    {
+      "key": "FSLP-2024",
+      "title": "[LMS][BA] Luyện đề VSTEP Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2025",
+      "title": "[LMS][BA] Mock Test Speaking – Chuyển STT và chấm phát âm sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2026",
+      "title": "[LMS][STT][BA] Short Answer Word Count ghi âm – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2027",
+      "title": "[LMS][STT][BA] Chuyển ShortAnswerWordBase sang FSEL Speech-to-Text",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2028",
+      "title": "[LMS][STT][BA] AI Practice Gym / Talk with Techie – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2031",
+      "title": "[Placement Test Speaking][BA] Chuyển STT và chấm phát âm Teacher sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2030",
+      "title": "[LCMS][STT][BA] Soạn Short Answer bằng ghi âm – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2029",
+      "title": "[LMS][STT][BA] Thi CK-GK Short Answer Speaking – Chuyển sang FSEL",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2032",
+      "title": "[BA] Phân tích yêu cầu",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2033",
+      "title": "[LMS Landing Page][Design] Dựng Video giới thiệu cho Section AI Practice Gym",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2034",
+      "title": "Khắc phục lỗ hổng bảo mật LMS FSEL theo báo cáo đánh giá 11/12/2026",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2035",
+      "title": "[R&D] Pillar 2 - Cài đặt quyền Reviewer - Merge cho các Leader của từng teams trong Project LMS",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2036",
+      "title": "[LMS Landing Page][Design] Thiết kế Section giới thiệu cho Section AI Practice Gym",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2037",
+      "title": "[LMS][Mobile][BA] Q&A Cập nhật giao diện xoay",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2038",
+      "title": "[LMS][DESIGN] Tạo Animation và State Machine cho bộ icon kỹ năng tiếng Hàn",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2039",
+      "title": "[FSEL GAME] Vẽ UI cho Area 2",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2040",
+      "title": "[Testing] [FE] [FSEL Portal/LMS Admin/LMS Admin Campus] Dashboard v2 - Lỗi giao diện và hiển thị trên Dashboard campus",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2041",
+      "title": "[Testing] [BE] [FSEL Portal/LMS Admin/LMS Admin Campus] Dashboard v2 - Lỗi API và số liệu trên Dashboard campus",
+      "status": "Ready for Testing"
+    },
+    {
+      "key": "FSLP-2042",
+      "title": "[FE][Dashboard Campus][Admin] Nút \"Xuất dữ liệu danh sách cần đôn đốc\" không gửi bộ lọc lớp",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2043",
+      "title": "[Dashboard Campus][Admin][BE] Xuất dữ liệu tuần quá khứ trả về dữ liệu hiện tại, không lấy bản ghi đã lưu của tuần",
+      "status": "In Review"
+    },
+    {
+      "key": "FSLP-2044",
+      "title": "Gửi email giấy chứng nhận TTH Quân khu 1",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2045",
+      "title": "[DESIGN] Gửi email giấy chứng nhận TTH Quân khu 1",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2046",
+      "title": "[Testing] [BE] [LMS Admin] Tool tạo tài khoản và Xuất Dữ liệu PT - Lỗi file nhập/xuất và dữ liệu báo cáo",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2047",
+      "title": "[Testing] [FE] [LMS Admin] Tool tạo tài khoản và Xuất Dữ liệu PT - Lỗi hiển thị và trạng thái popup nhập/xuất",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2048",
+      "title": "[BE] Gửi email giấy chứng nhận TTH Quân khu 1",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2049",
+      "title": "[FE] Gửi email giấy chứng nhận TTH Quân khu 1",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2050",
+      "title": "[Tester] Gửi email giấy chứng nhận TTH Quân khu 1",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2051",
+      "title": "[Testing] [FE] [LCMS] Cấu hình course sau khi hoàn thành (Course Advance Rule) - Lỗi cấu hình rule",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2052",
+      "title": "[Testing] [BE] [LCMS] Cấu hình course sau khi hoàn thành (Course Advance Rule) - Thứ tự rule bị đổi sau khi lưu",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2053",
+      "title": "[MOB] Bài test không set thời gian nhưng khi back ra vào lại thì đang hiện thời gian bị giảm dần",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2054",
+      "title": "[LMS] [FE] Nhận phản hồi và theo dõi tiến độ Ticket",
+      "status": "Testing Done"
+    },
+    {
+      "key": "FSLP-2055",
+      "title": "[LMS][BE] Tối ưu và cải tiến hiệu năng 1 số API",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-2056",
+      "title": "[BA] Gửi email giấy chứng nhận TTH Quân khu 1",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2057",
+      "title": "[LMS][Mob][Prod] Lỗi bị văng khỏi hệ thống khi tải bản ghi âm lên",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2058",
+      "title": "[LMS][FE] Bug Banner cảnh báo Tool AI làm FSEL trên hệ thống LMS",
+      "status": "Canceled"
+    },
+    {
+      "key": "FSLP-2059",
+      "title": "[LCMS] Bật/ tắt cấp giấy chứng nhận hoàn thành khóa học trên FSEL cho Học viên",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2060",
+      "title": "[BE] Không hiện mã giới thiệu",
+      "status": "In Review"
+    },
+    {
+      "key": "FSLP-2061",
+      "title": "Gửi SMS thông báo cho TTH Giáo viên",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2063",
+      "title": "[LMS][LMS Admin][Update][Tester] Cập nhật logic kiểm tra cấu hình AI Report theo OriginalId",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2062",
+      "title": "[LMS][LMS Admin][Update][BE] Cập nhật logic kiểm tra cấu hình AI Report theo OriginalId",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2066",
+      "title": "[LCMS][Tester] Cấu Hình hệ thống tự động cảnh báo thời gian hoàn thành cấu phần học tập của học sinh",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2064",
+      "title": "[LCMS][BE] Cấu Hình hệ thống tự động cảnh báo thời gian hoàn thành cấu phần học tập của học sinh",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2065",
+      "title": "[LCMS][FE] Cấu Hình hệ thống tự động cảnh báo thời gian hoàn thành cấu phần học tập của học sinh",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2067",
+      "title": "[LMS Admin][BE] Quản lý học sinh",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2068",
+      "title": "[LMS Admin][BA] Rà soát ảnh hưởng của thay đổi cách tính điểm Overall Progress",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2069",
+      "title": "[Landing Page][BA] SRS Landing page đại sứ + landing page tự học",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2071",
+      "title": "[LMS ADMIN][FE] Cập nhật Notification ảnh hưởng multi subject",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2072",
+      "title": "[LMS ADMIN][Mob] Cập nhật Notification ảnh hưởng multi subject",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2070",
+      "title": "[LMS ADMIN][BE] Cập nhật Notification ảnh hưởng multi subject",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2073",
+      "title": "[LMS ADMIN][Tester] Cập nhật Notification ảnh hưởng multi subject",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2074",
+      "title": "[LCMS] dạng câu hỏi Summary Completion (Drop Down) đang không save được ở cấu hình",
+      "status": "Testing Done"
+    },
+    {
+      "key": "FSLP-2075",
+      "title": "Tạo voucher học bổng 3 tháng trên FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2076",
+      "title": "[LCMS][DESIGN] Bật/ tắt cấp giấy chứng nhận hoàn thành khóa học trên FSEL cho Học viên",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2077",
+      "title": "[BA] Gửi SMS thông báo cho TTH Giáo viên",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2078",
+      "title": "[LCMS][BA] Bật/ tắt cấp giấy chứng nhận hoàn thành khóa học trên FSEL cho Học viên",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2079",
+      "title": "[LMS][Security] Chặn chiếm quyền tài khoản và đóng endpoint nguy hiểm",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2080",
+      "title": "[LMS][Security] Bổ sung phân quyền thiếu và chặn IDOR",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2081",
+      "title": "[LMS][Security] Upload và media an toàn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2082",
+      "title": "[LMS][Anti-cheat] Chống gian lận khi làm bài",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2083",
+      "title": "[LMS][Anti-cheat] Bảo vệ xu, quà, bảng xếp hạng, gói học và thanh toán",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2085",
+      "title": "[LMS][Security] Ngừng rò dữ liệu học sinh và mật khẩu",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2084",
+      "title": "[LMS][Security] Ingress, header bảo mật, rate limit và XSS",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2086",
+      "title": "[LMS][Platform] Cô lập môi trường test khỏi production và chặn DB ra Internet",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2087",
+      "title": "[LMS][Nghiệp vụ] Yêu cầu nghiệp vụ Thông tư 49, dữ liệu cá nhân, mở rộng kinh doanh và việc vận hành cần làm rõ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2089",
+      "title": "[LMS][Security] Máy chủ đăng nhập: khoá API quản lý OAuth client, login as user bằng mã dùng một lần, giới hạn password grant cho Admin/LCMS, bỏ clientSecret ở web",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2088",
+      "title": "[LMS][Security] Mã hoá response và payload API (nâng cấp cơ chế hiện có, mở rộng phạm vi)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2090",
+      "title": "[LMS][Security] OTP: bỏ OTP vạn năng, thêm hạn dùng và giới hạn số lần thử",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2091",
+      "title": "[LMS][Security] Core: đọc danh tính từ token đã xác thực, bỏ bypass phân quyền bằng Jwt.SecretKey",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2092",
+      "title": "[LMS][Security] Gỡ hoặc thêm [Permission] cho endpoint test, debug, quản trị; chặn /swagger, /metrics ở ingress",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2093",
+      "title": "[LMS][Security] Bỏ khoá OpenAI/Azure Speech/FSEL Speaking khỏi web và app, dùng token tạm do backend cấp",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2094",
+      "title": "[LMS][Security] Gỡ tài khoản quản trị RabbitMQ và khoá API đối tác khỏi app; đổi tài khoản RabbitMQ production",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2095",
+      "title": "[LMS][Security] Thêm [Permission] cho controller thiếu phân quyền và bật xác thực ở gateway",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2096",
+      "title": "[LMS][Security] Chống IDOR: lấy StudentId/UserId từ token thay vì request",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2097",
+      "title": "[LMS][Security] SignalR: thêm [Authorize] cho hub, bỏ hàm broadcast do client gọi",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2098",
+      "title": "[LMS][Security] Tenant lấy từ token khi đã đăng nhập; CORS theo danh sách domain",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2099",
+      "title": "[LMS][Security] Token phía client: không log, không lưu mật khẩu, chỉ gắn token cho gateway, cấm HTTP trần",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2100",
+      "title": "[LMS][Security] Core: kiểm audience token, chỉ nhận token qua URL cho SignalR, cảnh báo khi kiểm thu hồi token lỗi, bật RequireHttpsMetadata",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2101",
+      "title": "[LMS][Security] Giới hạn pageSize tối đa ở paging chung để chặn rút toàn bộ dữ liệu",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2102",
+      "title": "[LMS][Security] App: link mở từ ngoài chỉ vào được các màn cho phép",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2103",
+      "title": "[LMS][Security] Phiên đăng nhập LMS Admin, LCMS: tự gia hạn, đăng xuất thu hồi token, hạ hạn token từ 30 ngày",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2104",
+      "title": "[LMS][Security] Quy tắc mật khẩu thống nhất; IP ca thi lấy từ ingress; cookie tiện ích đặt HttpOnly",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2105",
+      "title": "[LMS][Security] App: khung xem tài liệu chỉ mở host của FSEL, xoá code Mirabot",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2106",
+      "title": "[LMS][Security] S3: access log và tra log, xoay khoá S3 prod, sửa CDN, đưa SEB/Ticket/Recruitment/Fsis ra khỏi bucket công khai",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2107",
+      "title": "[LMS][Security] Upload: thêm [Permission], server chọn bucket, chuyển bài nộp/ghi âm/báo cáo sang fsel/Private, allowlist loại file, giới hạn dung lượng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2108",
+      "title": "[LMS][Security] API chuyển giọng nói thành văn bản: [Permission] và chỉ nhận file trong bucket FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2109",
+      "title": "[LMS][Security] Presigned URL S3 để xem file riêng tư trong fsel/Private, chặn đọc ẩn danh",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2110",
+      "title": "[LMS][Security] [Hotfix] Bucket fsel-public chỉ cho đọc theo link, bật versioning, vá presigned URL upload ghi đè file bucket fsel",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2111",
+      "title": "[LMS][Security] Đóng hoàn toàn đọc ẩn danh bucket fsel: chuyển ảnh công khai sang fsel-public, nội dung bài học mở bằng link có chữ ký",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2112",
+      "title": "[LMS][Anti-cheat] Không trả đáp án và lời giải khi học sinh chưa nộp bài",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2113",
+      "title": "[LMS][Anti-cheat] Server tự chấm, bỏ qua isExact/IsCompletedAI do client gửi",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2114",
+      "title": "[LMS][Anti-cheat] Nộp bài: kiểm chủ sở hữu, chặn ghi khi đã nộp, chống ghi trùng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2115",
+      "title": "[LMS][Anti-cheat] Thời gian làm bài kiểm ở server: từ chối nộp muộn, tự nộp khi hết giờ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2116",
+      "title": "[LMS][Anti-cheat] Speaking: chỉ nhận file âm thanh hợp lệ của chính học sinh, transcript và văn bản mẫu do server xác định",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2117",
+      "title": "[LMS][Anti-cheat] Retry chấm AI: [Permission], kiểm chủ, giới hạn số lần",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2118",
+      "title": "[LMS][Anti-cheat] Kiểm gói học còn hạn ở server cho API nội dung trả phí",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2119",
+      "title": "[LMS][Anti-cheat] Chống bot/AI học hộ (kỹ thuật): Turnstile ở trang đăng nhập, giới hạn request và số phiên theo tài khoản, ghi tín hiệu tự động hoá",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2120",
+      "title": "[LMS][Anti-cheat] Bài nghe Placement Test: không cho tua khi đang làm bài",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2121",
+      "title": "[LMS][Anti-cheat] Web: màn Writing mới (learn-v2) chặn dán theo cấu hình offCopyPaste đang bật",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2122",
+      "title": "[LMS][Platform] Trang thi fsel-exam: nộp bài lỗi khi hết giờ thì gửi lại liên tục không dừng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2123",
+      "title": "[LMS][Anti-cheat] Kiểm cổng vào thi ở server: giờ bắt đầu, mở thủ công, IP, mã vào thi, Vắng/Vi phạm",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2124",
+      "title": "[LMS][Anti-cheat] Chặn tự cộng/trừ xu và gian lận đổi quà",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2125",
+      "title": "[LMS][Anti-cheat] Bảng xếp hạng: [Permission], trả DTO tối thiểu, quản lý sự kiện chỉ Admin",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2126",
+      "title": "[LMS][Anti-cheat] Chặn tự cấp khoá học và tạo đơn không quyền",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2127",
+      "title": "[LMS][Anti-cheat] Webhook thanh toán: kiểm chữ ký, số tiền, chống xử lý trùng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2128",
+      "title": "[LMS][Anti-cheat] Voucher: GET không ghi DB, không vượt số lượt dùng khi nhiều người dùng cùng lúc",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2129",
+      "title": "[LMS][Anti-cheat] Sửa lệch múi giờ: thưởng xu Focus Time và job tổng hợp kết quả hằng ngày",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2130",
+      "title": "[LMS][Security] Ingress: header bảo mật, HSTS và rate limit cho đăng nhập/OTP",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2131",
+      "title": "[LMS][Security] Web: lọc HTML bằng DOMPurify (XSS bài nộp forum), bỏ script unpkg không pin",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2132",
+      "title": "[LMS][Security] Tắt gửi PII lên Sentry/Clarity và che token, mật khẩu, OTP trong log",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2133",
+      "title": "[LMS][Security] Không lưu rõ, không trả mật khẩu qua API/Excel; khoá tạm khi nhập sai mật khẩu ở API đăng nhập",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2134",
+      "title": "[LMS][Security] Không đưa mật khẩu, OTP và token đặt lại mật khẩu lên URL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2135",
+      "title": "[LMS][Security] App: đăng xuất xoá sạch dữ liệu của tài khoản trên máy",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2136",
+      "title": "[LMS][Platform] Tách môi trường thử của LMS khỏi DB và khoá S3 production; DB/Redis riêng cho multi-subject; chặn SQL Server ra Internet",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2137",
+      "title": "[LMS][Platform] CI quét lỗ hổng: thư viện (NuGet, npm, pub), bí mật trong commit mới, image container; build-image phụ thuộc test",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2138",
+      "title": "[LMS][Platform] Sao lưu và khôi phục dữ liệu production: chưa có tài liệu, cần xác nhận hiện trạng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2139",
+      "title": "[LMS][Platform] Cảnh báo sự cố production: theo cấu hình, phần lớn cảnh báo không gửi cho ai",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2140",
+      "title": "[LMS][Platform] Log truy cập cũ có mật khẩu của người dùng: ai duyệt xoá, giữ bao lâu",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2141",
+      "title": "[LMS][Security] Nâng cấp cơ chế mã hoá: AES-256-GCM, IV ngẫu nhiên, khoá theo phiên do server cấp, sửa lỗi filter và interceptor",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2142",
+      "title": "[LMS][Security] Mở rộng mã hoá response cho API nội dung làm bài, kết quả có lời giải và dữ liệu cá nhân",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2143",
+      "title": "[LMS][Security] Mã hoá payload POST/PUT và chống replay cho API nộp bài, hoàn thành, nhận thưởng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2169",
+      "title": "[LMS][FE] Đăng nhập bằng mã một lần từ LMS Admin, xoá clientSecret khỏi cấu hình OIDC",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2168",
+      "title": "[LMS][BE] Login as user bằng mã dùng một lần, bỏ ImpersonationClientSecret và grant impersonation",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2167",
+      "title": "[LMS][BE] Thêm [Permission] cho ClientManagementApiController; password grant chỉ cho client Admin/LCMS; bỏ PKCE plain",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2171",
+      "title": "[LMS][BE] Xoá OTP bypass, thêm ExpiredAt + FailedCount cho OTP, cập nhật SecurityStamp khi đổi mật khẩu",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2170",
+      "title": "[LMS Admin][FE] Login as user: gọi API lấy mã một lần rồi mở LMS",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2173",
+      "title": "[LMS][Core] AuthContext dùng HttpContext.User; InternalSecretKey dùng khoá riêng + FixedTimeEquals + chỉ host nội bộ; PermissionAttribute chỉ so claim permission",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2172",
+      "title": "[LMS][BE] Xoá endpoint tool-get-otp-for-user, verify-default-otp; get-user-otps chỉ Admin",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2174",
+      "title": "[LMS][BE] Nâng Fsel.Core, cấu hình khoá nội bộ riêng, sửa PermissionMasterAttribute, smoke test luồng gọi chéo",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2175",
+      "title": "[LMS][DevOps] Ingress xoá header InternalSecretKey từ client",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2177",
+      "title": "[LMS][BE] Xoá mock-test/test-azure, TestController get-curl/xoá đáp án video; [Permission(role: nameof(EnumRole.Admin))] cho admin/other add-coin, delete-test; xoá client swagger ở prod",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2176",
+      "title": "[LMS][Core] Map claim trên .NET 10: RoleClaimType = \"role\", NameClaimType = \"name\" cho cả 2 nhánh JwtBearer",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2178",
+      "title": "[LMS][Core] [Permission(role: nameof(EnumRole.Admin))] cho CacheController; swagger.json chỉ bật ngoài Production",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2179",
+      "title": "[LMS][DevOps] Ingress deny /swagger, /metrics, /hangfire, /api/Cache; tắt ingress worker nội bộ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2182",
+      "title": "[LMS][BE] Endpoint cấp token Azure Speech/FSEL Speaking ngắn hạn ([Permission])",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2180",
+      "title": "[LMS][Mob] Chỉ khởi tạo Alice khi kDebugMode",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2181",
+      "title": "[LMS][BE] Xoá API thử AI, API convert-file và 2 API gửi thông báo hàng loạt đang mở ẩn danh",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2183",
+      "title": "[LMS][FE] Xoá openai + khoá OpenAI; Azure Speech dùng token tạm",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2184",
+      "title": "[LMS][Mob] Bỏ FSEL_SPEAKING_APP_KEY khỏi .env, lấy token tạm từ BE",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2186",
+      "title": "[LMS][DevOps] RabbitMQ production: tạo tài khoản riêng cho service, đổi mật khẩu admin, kiểm cổng ra Internet",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2185",
+      "title": "[LMS][Mob] Xoá widget và cấu hình RabbitMQ, xoá thư mục config/environment",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2187",
+      "title": "[LMS][BE] Thêm [Permission] cho các controller thiếu phân quyền (gồm API Admin/LCMS); DictionaryController (PT#19 phần xác thực)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2189",
+      "title": "[LMS][FE] Interceptor: chỉ đăng xuất khi gặp 401, gặp 403 thì hiện thông báo",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2188",
+      "title": "[LMS][BE] Gateway: tách route công khai, AuthenticationOptions cho route còn lại, không chuyển tiếp header nội bộ từ client (SEC-BE-17 phần xác thực)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2191",
+      "title": "[LMS][BE] [Authorize] cho NotificationHub, MockTestWritingHub, question-type hub; bỏ broadcast từ client",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2190",
+      "title": "[LMS][BE] Sửa các API nhận StudentId/UserId/schoolId từ request; update-student-* chỉ Admin; deduct-coin số lượng > 0",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2193",
+      "title": "[LMS][DevOps] Ingress: bỏ cors-allow-origin *, dùng danh sách domain theo môi trường",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2194",
+      "title": "[LMS][FE] Cung cấp danh sách origin web theo môi trường và kiểm luồng sau khi siết CORS",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2192",
+      "title": "[LMS][Core] TenantProvider/TenantHubFilter ưu tiên claim, bỏ returnUrl; cache key có tenant + user; CORS theo cấu hình",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2196",
+      "title": "[LMS][Mob] Bỏ lưu mật khẩu, xoá log token, tắt cleartext, chỉ đóng gói .env của flavor, allowBackup=false",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2195",
+      "title": "[LMS][FE] Bật kiểm ID token, log Warn, interceptor chỉ gắn token cho gateway",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2198",
+      "title": "[LMS][BE] Khai báo audience cho từng service và resource trong OpenIddict; nâng Fsel.Core; smoke test luồng gọi chéo và SignalR",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2197",
+      "title": "[LMS][Core] Kiểm audience ở nhánh OpenId, access_token qua query chỉ cho SignalR, RequireHttpsMetadata",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2199",
+      "title": "[LMS][DevOps] Cảnh báo khi kiểm thu hồi token lỗi kéo dài",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2200",
+      "title": "[LMS][Core] Giới hạn pageSize tối đa trong model/handler paging chung, cấu hình được, cho phép ngoại lệ theo endpoint",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2201",
+      "title": "[LMS][BE] Khai báo ngoại lệ cho endpoint export/danh mục cần lấy nhiều; nâng Fsel.Core",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2203",
+      "title": "[LMS][Mob] Rà và sửa chỗ gửi pageSize lớn để lấy hết dữ liệu",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2202",
+      "title": "[LMS][FE] Rà và sửa chỗ gửi pageSize lớn để lấy hết dữ liệu",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2204",
+      "title": "[LMS][Mob] Danh sách màn được mở từ link ngoài; giữ mã giới thiệu khi link không có referralCode",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2205",
+      "title": "[LMS Admin][FE] LCMS: tự gia hạn phiên, đăng xuất đúng, tách 401 và 403",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2207",
+      "title": "[LMS][BE] Đăng xuất thu hồi cả id_token; hạ hạn access token của client LMS Admin, LCMS xuống 24 giờ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2206",
+      "title": "[LMS Admin][FE] LMS Admin: lưu refresh token, tự gia hạn phiên, tách 401 và 403",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2208",
+      "title": "[LMS][BE] Một bộ quy tắc mật khẩu; không làm mất mật khẩu khi admin sửa tài khoản; IP ca thi ưu tiên X-Real-IP",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2209",
+      "title": "[LMS][FE] Bỏ kiểm định dạng ở ô mật khẩu đăng nhập và ô mật khẩu hiện tại",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2212",
+      "title": "[LMS][Core] Cookie tiện ích: HttpOnly=true, SameSite=Lax",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2211",
+      "title": "[LMS][Mob] App: bắt buộc chữ thường khi đặt mật khẩu mới",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2210",
+      "title": "[LMS Admin][FE] LMS Admin: bắt buộc chữ thường ở màn đổi mật khẩu học sinh và đổi mật khẩu lần đầu",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2214",
+      "title": "[LMS][DevOps] Bật access log cho fsel-public, fsel; tra log thời gian bucket mở (sau hotfix bucket fsel-public)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2213",
+      "title": "[LMS][Mob] WebView tài liệu chỉ mở host FSEL; xoá Mirabot",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2215",
+      "title": "[LMS][DevOps] Xoay khoá S3 prod, cập nhật cấu hình các service dùng S3",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2216",
+      "title": "[LMS][DevOps] Lifecycle multipart dở, cấu hình CDN cache key, purge URL test",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2217",
+      "title": "[LMS][BE] Chuyển SEB/Ticket/Recruitment/Fsis từ fsel-public sang vùng private",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2219",
+      "title": "[LMS][BE] Storage.Api: [Permission], server chọn bucket, allowlist, giới hạn dung lượng, header an toàn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2218",
+      "title": "[LMS][Core] FileHelper kiểm thêm magic bytes và dung lượng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2221",
+      "title": "[LMS][BE] Script chuyển bài nộp/ghi âm cũ từ fsel-public sang fsel/Private, cập nhật đường dẫn DB; xoá file báo cáo cũ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2220",
+      "title": "[LMS][BE] Chuyển các chỗ BE ghi cứng FselPublic (báo cáo, giọng nói, chatbot) sang fsel/Private",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2222",
+      "title": "[LMS][DevOps] proxy-body-size 10–50m cho auth/gateway/user/tracking, giữ lớn cho storage",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2223",
+      "title": "[LMS][FE] Bỏ bucketType=FselPublic/folder khi upload, thêm accept cho input file",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2224",
+      "title": "[LMS][Mob] Kiểm MIME/dung lượng trước upload, bỏ bucketType=FselPublic",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2225",
+      "title": "[LMS][BE] TranscriptController: [Permission], allowlist host bucket FSEL",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2226",
+      "title": "[LMS][BE] Tải ảnh khi dịch nội dung bằng AI: bỏ chờ đồng bộ, không nuốt lỗi",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2228",
+      "title": "[LMS][BE] Nâng Fsel.Core và rà API trả file riêng tư chưa qua AddS3BaseUrl ở 5 service",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2227",
+      "title": "[LMS][Core] AddS3BaseUrl trả presigned URL cho file trong fsel/Private, RemoveS3BaseUrl bỏ chữ ký",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2229",
+      "title": "[LMS][DevOps] Chặn đọc ẩn danh fsel/Private; tạo khoá S3 chỉ đọc cho 5 service",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2230",
+      "title": "[LMS][FE] Kiểm màn xem/nghe/tải file riêng tư với presigned URL, tự lấy link mới khi hết hạn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2231",
+      "title": "[LMS][Mob] Kiểm phát ghi âm, xem file riêng tư với presigned URL trên app đang phát hành; bản mới tự lấy link khi hết hạn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2233",
+      "title": "[LMS][BE] Vá presigned URL upload: [Permission], server chọn bucket, key GUID theo user, hết hạn ≤ 15 phút",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2232",
+      "title": "[LMS][DevOps] Policy fsel-public chỉ GetObject, CORS GET/HEAD; xác nhận policy/ACL fsel; bật versioning + lifecycle 30 ngày cho 2 bucket",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2234",
+      "title": "[LMS][Mob] Kiểm 3 luồng upload bằng presigned URL: góp ý, bài đăng, ghi âm câu trả lời ngắn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2235",
+      "title": "[LMS][Core] Mở rộng AddS3BaseUrl, AddS3BaseUrlToMediaPost ký link CDN cho bucket fsel",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2238",
+      "title": "[LMS][Mob] Đổi link viết cứng trỏ bucket fsel sang fsel-public",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2237",
+      "title": "[LMS][FE] Đổi khoảng 34 link viết cứng trỏ bucket fsel sang fsel-public",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2236",
+      "title": "[LMS][BE] Chuyển ảnh email và ảnh viết cứng sang fsel-public; rà API trả nội dung bài học chưa qua AddS3BaseUrl",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2240",
+      "title": "[LMS][DevOps] Cấu hình CDN production: kiểm chữ ký link, lấy file từ bucket private bằng khoá chỉ đọc",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2239",
+      "title": "[LMS][DevOps] Làm trước: xác nhận CDN hỗ trợ và thử trên staging",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2241",
+      "title": "[LMS][DevOps] Theo dõi file fsel còn bị đọc không chữ ký, sau đó đóng policy",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2243",
+      "title": "[LMS][BE] Đợt 1 – ExamPractice (luyện đề, VSTEP): kiểm chủ lượt làm, ẩn lời giải khi chưa nộp",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2242",
+      "title": "[LMS][BE] Đợt 1 – Course: ẩn đáp án và lời giải khi chưa nộp, kiểm chủ lượt làm",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2244",
+      "title": "[LMS][BE] Đợt 2 – Dạng chọn màu: thêm API kiểm từng lần chọn, sau đó ẩn đáp án",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2245",
+      "title": "[LMS][FE] Đợt 1 – Kiểm bài đầu vào, test learn-v2, luyện đề, VSTEP khi không còn đáp án; xoá đề mẫu có đáp án",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2246",
+      "title": "[LMS][FE] Đợt 2 – Dạng chọn màu: gọi máy chủ để biết đúng sai",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2248",
+      "title": "[LMS][Mob] Đợt 2 – Dạng chọn màu: gọi máy chủ để biết đúng sai",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2247",
+      "title": "[LMS][Mob] Đợt 1 – Kiểm app bản đang phát hành với API đã ẩn đáp án",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2249",
+      "title": "[LMS][BE] Bỏ isExact/IsCompletedAI khỏi request, server chấm lại (test, placement, lesson, homework, hub SaveResult)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2250",
+      "title": "[LMS][BE] Kiểm chủ sở hữu + chặn ghi khi Done cho test, homework, mock-test, placement, exam-practice",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2253",
+      "title": "[LMS][BE] Video bài học: kiểm chủ lượt học, mục tiêu tuần chỉ cộng một lần",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2252",
+      "title": "[LMS][BE] Bài nói MockTest: nộp lại một câu phải lưu được bản mới, không bỏ qua lỗi",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2251",
+      "title": "[LMS][BE] Unique (lượt, câu) + dọn trùng; trừ lượt làm lại đúng khi nộp cùng lúc",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2254",
+      "title": "[LMS][BE] Kiểm hạn nộp ở server, kích hoạt GetTimeToCompleteTestPublisher, chặn homework ngoài giờ mở",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2255",
+      "title": "[LMS][FE] Xử lý lỗi 'hết giờ' từ server khi nộp",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2258",
+      "title": "[LMS][DevOps] Thêm ffprobe vào image Course.Lms/ExamPractice",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2256",
+      "title": "[LMS][Mob] Xử lý lỗi 'hết giờ' từ server khi nộp",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2257",
+      "title": "[LMS][BE] Kiểm file audio (MIME, magic bytes, có âm thanh thật) và chủ sở hữu; văn bản mẫu từ đề; transcript server tạo",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2259",
+      "title": "[LMS][FE] Bỏ chọn file ở Speaking (chỉ ghi âm), accept audio/*, không gửi transcript",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2260",
+      "title": "[LMS][Mob] Chỉ gửi key file đã upload, bỏ speechTextAnswer",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2262",
+      "title": "[LMS][BE] Kiểm gói ở start/submit/xem nội dung trả phí (Course, ExamPractice phần trả phí)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2261",
+      "title": "[LMS][BE] Retry chấm AI: [Permission], kiểm chủ, giới hạn lượt; bỏ ghi DB trong GET forum",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2263",
+      "title": "[LMS][BE] Kiểm Turnstile ở server cho trang đăng nhập",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2265",
+      "title": "[LMS][BE] Lưu tín hiệu tự động hoá trên lượt làm",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2264",
+      "title": "[LMS][BE] Giới hạn request theo tài khoản ở gateway",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2266",
+      "title": "[LMS][BE] Giới hạn 2 phiên web và 2 phiên app cho mỗi tài khoản",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2268",
+      "title": "[LMS][Mob] Xử lý 429 và phiên bị đẩy ra",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2267",
+      "title": "[LMS][FE] Xử lý 429, không xoá đáp án khi lưu lỗi, gửi tín hiệu webdriver, gỡ captcha cũ ở màn đăng nhập",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2270",
+      "title": "[LMS][Mob] Khoá tua audio ở bài đầu vào",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2269",
+      "title": "[LMS][FE] Khoá tua audio ở bài đầu vào",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2272",
+      "title": "[LMS][FE] Trang thi: tự nộp bài khi hết giờ chỉ gửi lại có giới hạn và báo lỗi cho học sinh",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2271",
+      "title": "[LMS][FE] Màn Writing mới (learn-v2) chặn dán theo offCopyPaste",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2275",
+      "title": "[LMS][BE] Cộng/trừ xu bằng một lệnh UPDATE có điều kiện; chặn nhận thưởng nhiệm vụ hai lần",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2274",
+      "title": "[LMS][BE] UrBox: giá từng item, Quantity > 0, trừ xu đúng khi đổi cùng lúc; null-guard detail-exchange-history",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2273",
+      "title": "[LMS][BE] Khoá update-student-token; giới hạn + chống replay save-game-history",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2277",
+      "title": "[LMS][BE] Phân quyền student-learning-subject và OrderController (leaderboard, by-user-id)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2276",
+      "title": "[LMS][BE] StudentRankingController: [Permission], DTO tối thiểu, Admin cho quản lý sự kiện",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2280",
+      "title": "[LMS][BE] App Store kiểm Apple Root CA; tắt luồng VNPay",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2278",
+      "title": "[LMS][BE] Ordering CampusController: [Permission(role: nameof(EnumRole.Admin))] cho API tạo/xoá hàng loạt đơn; gỡ route campus khỏi ocelot",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2279",
+      "title": "[LMS][BE] Payoo notify: chữ ký, số tiền, idempotent, ReturnCode đúng; kiểm chủ đơn khi tạo link",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2281",
+      "title": "[LMS][BE] Payoo: vẫn tìm được đơn khi cache tenant đã hết hạn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2282",
+      "title": "[LMS][BE] Sửa check-voucher, không vượt số lượt dùng khi nhiều người dùng cùng lúc",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2284",
+      "title": "[LMS][DevOps] Header bảo mật + HSTS ở controller, annotation rate limit cho route đăng nhập/OTP/dictionary",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2285",
+      "title": "[LMS][FE] DOMPurify trong safe-html/fsel-safe pipe, allowlist domain pdf-viewer, xoá polyfill unpkg",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2283",
+      "title": "[LMS][BE] Focus Time và job chạy bù tính ngày theo giờ Việt Nam",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2286",
+      "title": "[LMS][Mob] Sentry tắt PII/screenshot; Clarity masking; bỏ SSID/DNS; gỡ AD_ID",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2287",
+      "title": "[LMS][Core] Che trường nhạy cảm trong ExceptionMiddleware/ToCurl",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2290",
+      "title": "[LMS][DevOps] Ingress: không ghi query string vào access log, xử lý log cũ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2288",
+      "title": "[LMS][BE] Log thanh toán: che số thẻ, token, họ tên, mã khách hàng, giữ mức Error",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2289",
+      "title": "[LMS][BE] Bỏ DefaultPassword rõ + xuất Excel mật khẩu; mã hoá và không trả mật khẩu SMTP; khoá tạm ở POST auth/login",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2292",
+      "title": "[LMS][FE] Màn đổi mật khẩu gọi POST check-current-password",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2291",
+      "title": "[LMS][BE] Thêm POST check-current-password; OTP, token đặt lại mật khẩu không nằm trên query",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2295",
+      "title": "[LMS][Mob] Đăng xuất: xoá kho HydratedBloc, reset đủ bloc, chờ xoá preference xong, dọn file",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2293",
+      "title": "[LMS][Mob] Màn đổi mật khẩu gọi POST check-current-password",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2294",
+      "title": "[LMS Admin][FE] LMS Admin: trang first-login đọc OTP sau dấu #",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2297",
+      "title": "[LMS][DevOps] Khoá S3 riêng cho các môi trường thử của LMS",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2296",
+      "title": "[LMS][DevOps] DB riêng cho autotest thay cho 3 DB prod đang dùng chung",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2299",
+      "title": "[LMS][DevOps] Firewall chặn SQL Server production từ Internet",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2298",
+      "title": "[LMS][DevOps] DB/Redis riêng cho multi-subject prod, bỏ DB CRM testing",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2300",
+      "title": "[LMS Admin][FE] LCMS: cấu hình UAT trỏ về beta, tách cấu hình multi-subject production ra file riêng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2302",
+      "title": "[LMS][DevOps] Job npm audit + gitleaks + trivy cho lms web",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2301",
+      "title": "[LMS][DevOps] Job security-scan + gitleaks + trivy cho Fsel_Src và Fsel_Core; build-image needs test",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2303",
+      "title": "[LMS][DevOps] Job osv-scanner + gitleaks cho lms-app",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2304",
+      "title": "[LMS][BE] Xử lý lỗ hổng Critical/High trong báo cáo quét đầu tiên (NuGet, image .NET 10)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2307",
+      "title": "[LMS][Core] AES-256-GCM trong EncryptionHelper, EncryptResponseAttribute hỗ trợ v2 theo khoá phiên, bỏ nuốt lỗi; DecryptResponseHandler (Refit) hỗ trợ v2",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2305",
+      "title": "[LMS][FE] Xử lý lỗ hổng Critical/High trong báo cáo npm audit/trivy đầu tiên",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2306",
+      "title": "[LMS][Mob] Xử lý lỗ hổng Critical/High trong báo cáo osv-scanner đầu tiên",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2308",
+      "title": "[LMS][BE] Endpoint cấp khoá phiên ([Permission]) và lưu Redis theo phiên; thu hồi khi logout/refresh",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2309",
+      "title": "[LMS][FE] Interceptor: lấy khoá phiên sau login/refresh, giải mã v2 theo header X-Encrypted, giữ v1 tạm; xoá khoá tĩnh khỏi environment khi tắt v1",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2310",
+      "title": "[LMS Admin][FE] LMS Admin, trang thi fsel-exam, pt-teacher: giải mã v2 với khoá phiên trước khi tắt v1",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2311",
+      "title": "[LMS][Mob] ResponseEncryptionInterceptor hỗ trợ v2 với khoá phiên; giữ v1 tạm; bỏ khoá khỏi .env khi tắt v1",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2312",
+      "title": "[LMS][BE] Gắn [EncryptResponse] cho API nội dung làm bài và xem lại kết quả (Course.Lms, ExamPractice)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2314",
+      "title": "[LMS][FE] Regression các màn dùng API vừa mã hoá (làm bài, xem kết quả, quản lý học sinh)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2313",
+      "title": "[LMS][BE] Gắn [EncryptResponse] cho API trả dữ liệu cá nhân (Identity, Course lớp học)",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2316",
+      "title": "[LMS][Core] Filter [DecryptRequest]: giải mã body v2, kiểm ts + nonce (Redis), cấu hình AllowPlainRequest",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2315",
+      "title": "[LMS][Mob] Regression các màn dùng API vừa mã hoá",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2317",
+      "title": "[LMS][BE] Gắn [DecryptRequest] cho API nộp bài, hoàn thành video, nộp forum, lưu game, đổi quà",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2319",
+      "title": "[LMS][Mob] Interceptor mã hoá body theo danh sách endpoint, thêm ts + nonce; báo phiên bản app để BE theo dõi chuyển tiếp",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2318",
+      "title": "[LMS][FE] Interceptor mã hoá body theo danh sách URL (cấu hình), thêm ts + nonce",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2322",
+      "title": "[LMS][DevOps] Rà nơi lưu log ingress cũ, xin duyệt rồi lọc hoặc xoá phần chứa mật khẩu",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2320",
+      "title": "[LMS][DevOps] Rà hiện trạng sao lưu, khôi phục DB, S3, Redis production và khôi phục thử một database",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2321",
+      "title": "[LMS][DevOps] Rà cảnh báo Alertmanager trên cụm thật, chốt danh sách cảnh báo, nơi nhận, người trực",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2324",
+      "title": "[LMS][BE] LMS: chặn tạo bài, bắt đầu, nộp, lấy câu hỏi khi chưa qua cổng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2323",
+      "title": "[LMS][BE] Examination.Setting: hàm kiểm cổng vào thi dùng chung",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2326",
+      "title": "[LMS][BE] Mã vào thi: nhận bằng POST, giới hạn số lần sai, lưu kết quả qua mã ở server",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2325",
+      "title": "[LMS][BE] Examination.Setting: khoá 3 endpoint nội bộ, không ghi đè Vi phạm, Vắng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2327",
+      "title": "[LMS][FE] fsel-exam: gửi mã bằng POST, không lưu mã, hiện lỗi cổng do server trả",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2328",
+      "title": "[LMS][BE] Xem OTP của học sinh: chỉ CSKH, chỉ học sinh cùng phạm vi, không trả OTP còn hiệu lực",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2331",
+      "title": "[LMS][BE] Identity: phân quyền API giáo viên và 2 endpoint học sinh đang ẩn danh",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2329",
+      "title": "[LMS][BE] Identity: bật lại [Permission] cho quản lý nhóm người dùng, chặn gán role cao hơn người gọi",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2330",
+      "title": "[LMS][BE] LCMS: [Permission(MasterAdmin)] cho đề thi, danh mục, lưu trữ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2332",
+      "title": "[LMS][BE] Phân quyền nhóm endpoint ẩn danh: email tiến độ, cấu hình học, forum, báo cáo Hà Nội, bàn phím, chú âm",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2333",
+      "title": "[LMS][BE] Đặt lại mật khẩu: chỉ cho user đích có role thấp hơn và cùng trường, campus",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2334",
+      "title": "[LMS][BE] Tiến độ học: đối chiếu StudentId với người gọi; kiểm đổi level, học lại khoá",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2336",
+      "title": "[LMS][DevOps] Thu hồi token GitLab trong .npmrc, cấp token qua biến CI",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2335",
+      "title": "[LMS][BE] assign-course-to-students: chỉ Admin, CSO, kiểm gói học",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2338",
+      "title": "[LMS][Tester] Retest pentest: Gỡ hoặc thêm [Permission] cho endpoint test, debug, quản trị; chặn /swagger, /metrics ở ingress",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2337",
+      "title": "[LMS][Tester] Retest pentest: Máy chủ đăng nhập: khoá API quản lý OAuth client, login as user bằng mã dùng một lần, giới hạn password grant cho Admin/LCMS, bỏ clientSecret ở web",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2340",
+      "title": "[LMS][Tester] Retest pentest: Chống IDOR: lấy StudentId/UserId từ token thay vì request",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2339",
+      "title": "[LMS][Tester] Retest pentest: Thêm [Permission] cho controller thiếu phân quyền và bật xác thực ở gateway",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2341",
+      "title": "[LMS][Tester] Retest pentest: Tenant lấy từ token khi đã đăng nhập; CORS theo danh sách domain",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2343",
+      "title": "[LMS][Tester] Retest pentest: Upload: thêm [Permission], server chọn bucket, chuyển bài nộp/ghi âm/báo cáo sang fsel/Private, allowlist loại file, giới hạn dung lượng",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2342",
+      "title": "[LMS][Tester] Retest pentest: S3: access log và tra log, xoay khoá S3 prod, sửa CDN, đưa SEB/Ticket/Recruitment/Fsis ra khỏi bucket công khai",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2345",
+      "title": "[LMS][Tester] Retest pentest: Bảng xếp hạng: [Permission], trả DTO tối thiểu, quản lý sự kiện chỉ Admin",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2344",
+      "title": "[LMS][Tester] Retest pentest: Kiểm gói học còn hạn ở server cho API nội dung trả phí",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2347",
+      "title": "[LMS][Tester] Retest pentest: Ingress: header bảo mật, HSTS và rate limit cho đăng nhập/OTP",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2348",
+      "title": "[LMS][Tester] Retest pentest: Web: lọc HTML bằng DOMPurify (XSS bài nộp forum), bỏ script unpkg không pin",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2346",
+      "title": "[LMS][Tester] Retest pentest: Voucher: GET không ghi DB, không vượt số lượt dùng khi nhiều người dùng cùng lúc",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2350",
+      "title": "[LMS][Tester] Retest pentest: [Hotfix] Bucket fsel-public chỉ cho đọc theo link, bật versioning, vá presigned URL upload ghi đè file bucket fsel",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2349",
+      "title": "[LMS][Tester] Retest pentest: CI quét lỗ hổng: thư viện (NuGet, npm, pub), bí mật trong commit mới, image container; build-image phụ thuộc test",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2351",
+      "title": "[LMS][Tester] Retest pentest: Đóng hoàn toàn đọc ẩn danh bucket fsel: chuyển ảnh công khai sang fsel-public, nội dung bài học mở bằng link có chữ ký",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2352",
+      "title": "[LMS Admin][DESIGN] Bổ sung tính năng Export báo cáo kết quả học tập theo từng khóa học dành cho học viên đã hoàn thành khóa cũ và chuyển sang khóa mới.",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2353",
+      "title": "[LCMS][BE] Bật/ tắt cấp giấy chứng nhận hoàn thành khóa học trên FSEL cho Học viên",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2354",
+      "title": "[LCMS][FE] Bật/ tắt cấp giấy chứng nhận hoàn thành khóa học trên FSEL cho Học viên",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2355",
+      "title": "[LCMS][Tester] Bật/ tắt cấp giấy chứng nhận hoàn thành khóa học trên FSEL cho Học viên",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2356",
+      "title": "[LMS][BE] Cập nhật Notification ảnh hưởng multi subject",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2357",
+      "title": "[LMS][FE] Cập nhật Notification ảnh hưởng multi subject",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2358",
+      "title": "[LMS][Mob] Cập nhật Notification ảnh hưởng multi subject",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2359",
+      "title": "[LMS][Tester] Cập nhật Notification ảnh hưởng multi subject",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2360",
+      "title": "[LMS][FE] Cập nhật UI UX trang mua gói",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2361",
+      "title": "[LMS][Mob] Cập nhật UI UX trang mua gói",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2362",
+      "title": "[LMS][Tester] Cập nhật UI UX trang mua gói",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2363",
+      "title": "[LMS][BE] Cập nhật UI UX thông báo gói hết hạn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2364",
+      "title": "[LMS][FE] Cập nhật UI UX thông báo gói hết hạn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2366",
+      "title": "[LMS][Tester] Cập nhật UI UX thông báo gói hết hạn",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2365",
+      "title": "[LMS][Mob] Cập nhật UI UX thông báo gói hết hạn",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2367",
+      "title": "[LMS][BE] Cập nhật Prompt ChatGpt Moderation",
+      "status": "Testing Done"
+    },
+    {
+      "key": "FSLP-2368",
+      "title": "[LMS][BE] Tối ưu và cải tiến hiệu năng 1 số API",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2369",
+      "title": "[FE] [Testing] [Web] [LMS] bấm tiếp tục ở câu cuối cùng của trang không chuyển sang trang tiếp theo",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2370",
+      "title": "[LMS][FE] Sửa lại danh sách tỉnh theo CRM",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2371",
+      "title": "[LMS][DESIGN] Giới hạn truy cập AI Practice Gym theo tiến độ hoàn thành Unit",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2373",
+      "title": "[FE] [Testing] [Web] [LMS] navigate vị trí câu đang làm đối với câu hỏi speaking và và writing",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2374",
+      "title": "[FE] [Testing] [Web] [LMS] Skill Reading chưa đổi button Tiếp tục => Nộp bài khi cuộn đến câu cuối",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2375",
+      "title": "[FE] [Testing] [Web] [LMS] Không đổi button Tiếp tục = Nộp bài khi học viên đã làm xong bài ở skill Reading",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2376",
+      "title": "[LMS][BA] Cập nhật prompt ChatGPT Moderation cho Class Forum",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2377",
+      "title": "[LMS][LCMS][BA] Tổng hợp AI chấm Speaking và Writing cho Class Forum, IELTS Mock Test và VSTEP",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2378",
+      "title": "[LMS-ADMIN-PORTAL][FE] Quản lý học sinh",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2379",
+      "title": "[LMS Admin Campus] [Design][Update] Tổng hợp điểm quá trình, xét điều kiện dự thi và tính điểm học phần",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2380",
+      "title": "[LMS] Cập nhật ngưỡng mức điểm Pronunciation và màu phản hồi từng từ",
+      "status": "In Development"
+    },
+    {
+      "key": "FSLP-2381",
+      "title": "[LMS][FE] Sửa lại danh sách tỉnh theo CRM",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2382",
+      "title": "[LMS][Tester] Sửa lại danh sách tỉnh theo CRM",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2383",
+      "title": "[LMS][LMS Admin][BA] Cập nhật logic kiểm tra cấu hình AI Report theo OriginalId",
+      "status": "Ready for Review"
+    },
+    {
+      "key": "FSLP-2386",
+      "title": "[LMS][Mob] Cập nhật ngưỡng mức điểm Pronunciation và màu phản hồi từng từ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2385",
+      "title": "[LMS][FE] Cập nhật ngưỡng mức điểm Pronunciation và màu phản hồi từng từ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2384",
+      "title": "[LMS][BE] Cập nhật ngưỡng mức điểm Pronunciation và màu phản hồi từng từ",
+      "status": "Ready for Integration"
+    },
+    {
+      "key": "FSLP-2387",
+      "title": "[LMS][Tester] Cập nhật ngưỡng mức điểm Pronunciation và màu phản hồi từng từ",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2388",
+      "title": "[LMS][Class Forum Speaking][FE] Tích hợp FSEL STT, Pronunciation và kiểm duyệt nội dung FSEL Moderation",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2389",
+      "title": "[LMS][Class Forum Speaking][Mob] Tích hợp FSEL STT, Pronunciation và kiểm duyệt nội dung FSEL Moderation",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2390",
+      "title": "[LMS][Class Forum Speaking][Tester] Tích hợp FSEL STT, Pronunciation và kiểm duyệt nội dung FSEL Moderation",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2391",
+      "title": "[FSEL CAMPUS][BA] Cập nhật các thay đổi trong thông tin giáo viên FSEL CAMPUS",
+      "status": "Ready for Review"
+    },
+    {
+      "key": "FSLP-2392",
+      "title": "[FSEL CAMPUS][DESIGN] Cập nhật các thay đổi trong thông tin giáo viên FSEL CAMPUS",
+      "status": "In Progress"
+    },
+    {
+      "key": "FSLP-2393",
+      "title": "[Production] [Mobile] [Sentry] OSError: OS Error: Software caused connection abort, errno = 103",
+      "status": "Ready for Testing"
+    },
+    {
+      "key": "FSLP-2394",
+      "title": "[FE] Không hiển thị thông tin của học sinh đang kiên kết với phụ huynh",
+      "status": "Ready for Development"
+    },
+    {
+      "key": "FSLP-2395",
+      "title": "[LMS Admin Campus] Quy trình phúc tra, khiếu nại kết quả thi, lịch sử sửa điểm và nhật ký lượt làm bài",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2396",
+      "title": "[LMS] Quy trình phúc tra, khiếu nại kết quả thi",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2397",
+      "title": "[LMS Admin] Minh bạch AI chấm điểm và giáo viên duyệt/sửa điểm AI",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2398",
+      "title": "[LMS] Minh bạch AI chấm điểm và giáo viên duyệt/sửa điểm AI",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2399",
+      "title": "[LMS Admin Campus] [BA] Quy trình phúc tra, khiếu nại kết quả thi, lịch sử sửa điểm và nhật ký lượt làm bài",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2400",
+      "title": "[BA] Tài liệu HDSD",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2401",
+      "title": "[LCMS][DESIGN][UPDATE] Cấu hình hệ thống tự động cảnh báo thời gian hoàn thành cấu phần học tập của học sinh",
+      "status": "Ready for Review"
+    },
+    {
+      "key": "FSLP-2402",
+      "title": "[FSEL CAMPUS] Luồng kết thúc giáo trình theo cấu hình động",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2403",
+      "title": "[FSEL CAMPUS][BA] Luồng kết thúc giáo trình theo cấu hình động",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2405",
+      "title": "[LMS Campus][BA] Hoàn thiện đặc tả US7 giới hạn tua Video",
+      "status": "Open"
+    },
+    {
+      "key": "FSLP-2404",
+      "title": "[LMS][BA] Cập nhật ngưỡng điểm Pronunciation và màu phản hồi từng từ",
+      "status": "Done"
+    },
+    {
+      "key": "FSLP-2406",
+      "title": "[FSEL GAME] Test game bản MVP ver 1",
+      "status": "Open"
+    }
+  ],
+  "pages": [
+    {
+      "id": "110986053",
+      "title": "[LMS] Hệ thống notification ver 1.2 - Trung tâm thông báo",
+      "version": 12
+    },
+    {
+      "id": "110986078",
+      "title": "[LMS][Mobile] Cập nhật giao diện mới của bài tập Handwriting và Tracing trên LMS Mobile",
+      "version": 2
+    },
+    {
+      "id": "110986213",
+      "title": "[LMS] Cải tiến tính năng luyện đề VSTEP",
+      "version": 10
+    },
+    {
+      "id": "110986221",
+      "title": "[LMS Admin] Thống kê báo cáo",
+      "version": 12
+    },
+    {
+      "id": "110986292",
+      "title": "[LMS Admin] Bổ sung chức năng xuất báo cáo kết quả học tập theo khóa học",
+      "version": 5
+    },
+    {
+      "id": "110986468",
+      "title": "Q&A: [LMS Admin] Update Hệ thống thi giữa kỳ, cuối kỳ theo lịch nhà trường",
+      "version": 7
+    },
+    {
+      "id": "110986499",
+      "title": "[LMS] Cập nhật UI UX thông báo gói hết hạn",
+      "version": 2
+    },
+    {
+      "id": "110986505",
+      "title": "[LMS] Giới hạn truy cập AI Practice Gym theo tiến độ hoàn thành Unit",
+      "version": 7
+    },
+    {
+      "id": "110986783",
+      "title": "Tổng hợp AI chấm Speaking và Writing – ClassForum, IELTS Mock Test, VSTEP",
+      "version": 2
+    },
+    {
+      "id": "110986803",
+      "title": "[FSEL CAMPUS] Cập nhật các thay đổi trong thông tin giáo viên FSEL CAMPUS",
+      "version": 2
+    },
+    {
+      "id": "110986845",
+      "title": "[LMS Admin] Quy trình phúc tra, khiếu nại kết quả thi, lịch sử sửa điểm và nhật ký lượt làm bài",
+      "version": 1
+    },
+    {
+      "id": "110986870",
+      "title": "[FSEL CAMPUS] Luồng kết thúc giáo trình theo cấu hình động",
+      "version": 2
+    },
+    {
+      "id": "110986872",
+      "title": "[LMS Campus] Giới hạn tua Video theo điểm Video của Lesson liền trước",
+      "version": 4
+    }
+  ],
+  "pending_retried": [
+    "85860577",
+    "85860579",
+    "85860915",
+    "85860950",
+    "110985436",
+    "110985979",
+    "110986036"
+  ],
+  "graph_counts": {
+    "nodes": 1618,
+    "edges": 1371
+  }
+}
