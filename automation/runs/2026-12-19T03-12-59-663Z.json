@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-19T03:12:59.663Z",
+  "status": "blocked",
+  "errors": [
+    "Jira denied access HTTP 403",
+    "Confluence denied access HTTP 403"
+  ],
+  "pagination_complete": false,
+  "pending_retry": "blocked by source access",
+  "graph_changed": false,
+  "watermark_advanced": false,
+  "nodes": 1618,
+  "edges": 1371,
+  "deployment": "unverified"
+}
