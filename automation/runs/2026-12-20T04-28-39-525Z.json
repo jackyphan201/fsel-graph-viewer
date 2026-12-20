@@ -1,0 +1,12 @@
+{
+  "started_at": "2026-12-20T04:28:39.525Z",
+  "status": "blocked",
+  "errors": [
+    "Jira HTTP 403",
+    "Confluence HTTP 403"
+  ],
+  "watermark_advanced": false,
+  "graph_changed": false,
+  "pending_preserved": true,
+  "deployment": "unverified"
+}
