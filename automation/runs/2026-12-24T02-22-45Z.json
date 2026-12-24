@@ -1,0 +1,73 @@
+{
+  "started_at": "2026-12-24T02:22:45Z",
+  "status": "blocked",
+  "base_commit": "ad5767554a95f1ff3bf3d7195d9f8ab886efb3e1",
+  "queries": {
+    "jira": "project IN (FSEL,FHI,FSLP) AND created >= \"2026-11-26 00:00\" AND created < \"2026-12-24 02:22\" ORDER BY created ASC",
+    "confluence": "type = page AND space IN (\"FD\", \"LFD\") AND created >= \"2026-11-26 00:00\" AND created < \"2026-12-24 02:22\" ORDER BY created ASC",
+    "timezone": "unconfirmed; overlap exceeds 24h; upper bound conservatively before run start"
+  },
+  "sources": {
+    "jira": {
+      "complete": false,
+      "error": "HTTP 403",
+      "start_at": 0
+    },
+    "confluence": {
+      "complete": false,
+      "error": "HTTP 403",
+      "start": 0
+    }
+  },
+  "pending_page_reads": [
+    {
+      "id": "85860577",
+      "status": "HTTP 403"
+    },
+    {
+      "id": "85860579",
+      "status": "HTTP 403"
+    },
+    {
+      "id": "85860915",
+      "status": "HTTP 403"
+    },
+    {
+      "id": "85860950",
+      "status": "HTTP 403"
+    },
+    {
+      "id": "110985436",
+      "status": "HTTP 403"
+    },
+    {
+      "id": "110985979",
+      "status": "HTTP 403"
+    },
+    {
+      "id": "110986036",
+      "status": "HTTP 403"
+    }
+  ],
+  "new_verified_pairs": 0,
+  "graph_changed": false,
+  "catalog_changed": false,
+  "watermark_before": "2026-11-27T08:02:33.316Z",
+  "watermark_after": "2026-11-27T08:02:33.316Z",
+  "validation": {
+    "nodes": 1618,
+    "edges": 1371,
+    "unique_nodes": true,
+    "valid_endpoints": true,
+    "duplicate_edges": 0,
+    "baseline_preserved": true
+  },
+  "public_graph_check": {
+    "status": 200,
+    "nodes": 1618,
+    "edges": 1371,
+    "updated_at": "2026-12-02T04:21:26.984369+00:00",
+    "exact_match": false
+  },
+  "deployment": "No graph revision produced; post-commit workflow verification follows."
+}
