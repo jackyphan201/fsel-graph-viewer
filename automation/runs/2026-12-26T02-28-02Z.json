@@ -1,0 +1,121 @@
+{
+  "started_at": "2026-12-26T02:28:02Z",
+  "status": "blocked_source_access",
+  "base_commit": "80b7c288aad87abc8fb3de789b1772085e495919",
+  "queries": {
+    "jira": "project IN (FSEL,FHI,FSLP) AND created >= \"2026-11-26 00:00\" ORDER BY created ASC",
+    "confluence": "type = page AND space IN (\"FD\", \"LFD\") AND created >= \"2026-11-26 00:00\" ORDER BY created ASC",
+    "page_size": 50,
+    "upper_safe_bound": "2026-12-26T02:28:02Z"
+  },
+  "sources": {
+    "jira": {
+      "complete": false,
+      "http_status": 403,
+      "pages_read": 0
+    },
+    "confluence": {
+      "complete": false,
+      "http_status": 403,
+      "pages_read": 0
+    }
+  },
+  "pending_rechecks": [
+    {
+      "page_id": "85860577",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "85860579",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "85860915",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "85860950",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "110985436",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "110985979",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "110986036",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "110986468",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "110986803",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "110986845",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "110986872",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "116163437",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "116163452",
+      "http_status": 403,
+      "verified": false
+    },
+    {
+      "page_id": "116163468",
+      "http_status": 403,
+      "verified": false
+    }
+  ],
+  "changes": {
+    "nodes_added": 0,
+    "edges_added": 0,
+    "graph_unchanged": true,
+    "catalog_unchanged": true
+  },
+  "watermark_before": "2026-11-27T08:02:33.316Z",
+  "watermark_after": "2026-11-27T08:02:33.316Z",
+  "pending_retained": 14,
+  "validation": {
+    "json_valid": true,
+    "unique_node_ids": true,
+    "edge_endpoints_valid": true,
+    "baseline_preserved": true,
+    "nodes": 2235,
+    "edges": 1421,
+    "edge_duplicates": 0
+  },
+  "errors": [
+    "Jira search HTTP 403; service account read permission denied.",
+    "Confluence search and all 14 pending page reads HTTP 403; service account read permission denied."
+  ],
+  "pages_verification": {
+    "status": "pending_post_commit",
+    "expected_graph_revision": "2026-12-25T02:26:41Z"
+  }
+}
