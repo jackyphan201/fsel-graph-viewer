@@ -115,7 +115,17 @@
     "Confluence search and all 14 pending page reads HTTP 403; service account read permission denied."
   ],
   "pages_verification": {
-    "status": "pending_post_commit",
-    "expected_graph_revision": "2026-12-25T02:26:41Z"
+    "status": "verified",
+    "deployment_run": 51885749139,
+    "deployment_commit": "dc1123ef3aa338b8df94da29eec8b2282fc83d08",
+    "deployment_conclusion": "success",
+    "index_http_status": 200,
+    "index_fetches_graph": true,
+    "graph_http_status": 200,
+    "live_graph_revision": "2026-12-25T02:26:41Z",
+    "nodes": 2235,
+    "edges": 1421,
+    "graph_matches_expected": true,
+    "scrapling_error": "bulk_get failed; verified using direct HTTP fallback"
   }
 }
