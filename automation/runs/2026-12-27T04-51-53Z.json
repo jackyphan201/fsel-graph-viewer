@@ -1,0 +1,112 @@
+{
+  "started_at": "2026-12-27T04:51:53.214Z",
+  "finished_at": "2026-12-27T04:52:59.386Z",
+  "status": "blocked_source_access",
+  "base_commit": "acad87604f4ddb0c0f79ce7ae9e6150f2c551517",
+  "query_lower_bound": "2026-11-26 00:00",
+  "safe_upper_bound": "2026-12-27T04:51:53.214Z",
+  "timezone": "unconfirmed; lower bound includes >24h overlap",
+  "sources": {
+    "jira": {
+      "complete": false,
+      "start_at": 0,
+      "max_results": 50,
+      "error": "HTTP 403"
+    },
+    "confluence": {
+      "complete": false,
+      "start": 0,
+      "limit": 50,
+      "spaces": [
+        "FD",
+        "LFD"
+      ],
+      "error": "HTTP 403"
+    }
+  },
+  "pending_reads": [
+    {
+      "page_id": "85860577",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "85860579",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "85860915",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "85860950",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "110985436",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "110985979",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "110986036",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "110986468",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "110986803",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "110986845",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "110986872",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "116163437",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "116163452",
+      "error": "HTTP 403"
+    },
+    {
+      "page_id": "116163468",
+      "error": "HTTP 403"
+    }
+  ],
+  "tool_correction": "Initial pending reads rejected content_limit=20000; all retried with valid 15000 and denied HTTP 403.",
+  "new_pairs": 0,
+  "graph_changed": false,
+  "catalog_changed": false,
+  "watermark_before": "2026-11-27T08:02:33.316Z",
+  "watermark_after": "2026-11-27T08:02:33.316Z",
+  "pending_retained": 14,
+  "validation": {
+    "json_valid": true,
+    "unique_node_ids": true,
+    "edge_endpoints_valid": true,
+    "duplicate_edges": 0,
+    "baseline_preserved": true,
+    "nodes": 2235,
+    "edges": 1421
+  },
+  "pages": {
+    "checked_at": "2026-12-27T04:52:59.304Z",
+    "index_status": 200,
+    "graph_status": 200,
+    "revision": "2026-12-25T02:26:41Z",
+    "nodes": 2235,
+    "edges": 1421,
+    "matches": true,
+    "verification": "Direct HTTP raw Git blob SHA equals canonical graph blob; Scrapling text extraction changes whitespace in node text.",
+    "git_blob_sha": "02229df27ab642da53e56bfd05e47a97e07acd1f"
+  }
+}
