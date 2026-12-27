@@ -107,6 +107,19 @@
     "edges": 1421,
     "matches": true,
     "verification": "Direct HTTP raw Git blob SHA equals canonical graph blob; Scrapling text extraction changes whitespace in node text.",
-    "git_blob_sha": "02229df27ab642da53e56bfd05e47a97e07acd1f"
+    "git_blob_sha": "02229df27ab642da53e56bfd05e47a97e07acd1f",
+    "post_commit": {
+      "scan_commit": "359b324e48ace16b3b98dfe1e0dadedc313841b7",
+      "deployment_run": 52059350705,
+      "status": "completed",
+      "conclusion": "success",
+      "verified_at": "2026-12-27T04:55:12.308Z",
+      "index_http": 200,
+      "graph_http": 200,
+      "graph_blob_sha": "02229df27ab642da53e56bfd05e47a97e07acd1f",
+      "graph_revision": "2026-12-25T02:26:41Z",
+      "nodes": 2235,
+      "edges": 1421
+    }
   }
 }
