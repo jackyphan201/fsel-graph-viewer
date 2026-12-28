@@ -1,0 +1,397 @@
+{
+  "started_at": "2026-12-28T02:10:46.057Z",
+  "status": "partial_source_extraction",
+  "source_access": "restored",
+  "queries": {
+    "jira": "project IN (FSEL,FHI,FSLP) AND created >= \"2026-11-26 00:00\" ORDER BY created ASC",
+    "confluence": "type = page AND space IN (\"FD\", \"LFD\") AND created >= \"2026-11-26 00:00\" ORDER BY created ASC",
+    "overlap": "more than 24 hours before prior watermark; connector timezone unconfirmed",
+    "upper_bound": "2026-12-28T02:10:46.057Z"
+  },
+  "pagination": {
+    "jira": {
+      "complete": true,
+      "pages": 15,
+      "records": 735
+    },
+    "confluence": {
+      "complete": true,
+      "pages": 1,
+      "records": 20
+    },
+    "pending_reverse_search": {
+      "complete": true,
+      "records": 8
+    }
+  },
+  "new_issue_keys": [
+    "FSLP-2538",
+    "FSLP-2539",
+    "FSLP-2541",
+    "FSLP-2540",
+    "FSLP-2542",
+    "FSLP-2543",
+    "FSLP-2544",
+    "FSLP-2545",
+    "FSLP-2546",
+    "FSLP-798"
+  ],
+  "verified_pairs_added": [
+    {
+      "jira_key": "FSLP-2542",
+      "page_id": "116162603"
+    },
+    {
+      "jira_key": "FSLP-2543",
+      "page_id": "116162603"
+    },
+    {
+      "jira_key": "FSLP-2544",
+      "page_id": "116162603"
+    },
+    {
+      "jira_key": "FSLP-798",
+      "page_id": "110986803"
+    },
+    {
+      "jira_key": "FSLP-1696",
+      "page_id": "110986872"
+    }
+  ],
+  "reference_only": [
+    {
+      "jira_keys": [
+        "FSLP-1792",
+        "FSLP-1998",
+        "FSLP-1999",
+        "FSLP-2000",
+        "FSLP-2001"
+      ],
+      "page_id": "85860915",
+      "reason": "related document for different question type; no implementation edge"
+    },
+    {
+      "jira_key": "FSLP-1601",
+      "page_id": "110986872",
+      "reason": "LCMS configuration task refers to LMS specification; not evidence of implementing LMS page"
+    }
+  ],
+  "source_reads": [
+    {
+      "page_id": "85860577",
+      "version": 1,
+      "source_updated_at": "2026-10-23T14:59:38.335+07:00",
+      "empty": true,
+      "truncated": false
+    },
+    {
+      "page_id": "85860579",
+      "version": 4,
+      "source_updated_at": "2026-10-23T17:27:24.759+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "85860915",
+      "version": 8,
+      "source_updated_at": "2026-11-09T16:37:59.482+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "85860950",
+      "version": 1,
+      "source_updated_at": "2026-11-02T17:56:09.976+07:00",
+      "empty": true,
+      "truncated": false
+    },
+    {
+      "page_id": "110985436",
+      "version": 1,
+      "source_updated_at": "2026-11-06T20:42:05.744+07:00",
+      "empty": true,
+      "truncated": false
+    },
+    {
+      "page_id": "110985979",
+      "version": 1,
+      "source_updated_at": "2026-11-20T20:02:27.674+07:00",
+      "empty": true,
+      "truncated": false
+    },
+    {
+      "page_id": "110986036",
+      "version": 3,
+      "source_updated_at": "2026-12-01T09:23:44.138+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986468",
+      "version": 7,
+      "source_updated_at": "2026-12-08T15:07:26.050+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986803",
+      "version": 2,
+      "source_updated_at": "2026-12-17T16:50:14.110+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986845",
+      "version": 3,
+      "source_updated_at": "2026-12-22T08:49:31.962+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "110986872",
+      "version": 6,
+      "source_updated_at": "2026-12-21T09:49:31.147+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116163437",
+      "version": 3,
+      "source_updated_at": "2026-12-24T16:22:12.141+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116163452",
+      "version": 1,
+      "source_updated_at": "2026-12-23T14:17:52.342+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116163468",
+      "version": 2,
+      "source_updated_at": "2026-12-23T17:48:42.402+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "110986053",
+      "version": 12,
+      "source_updated_at": "2026-12-17T14:41:07.233+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "110986078",
+      "version": 2,
+      "source_updated_at": "2026-12-11T10:35:50.198+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986213",
+      "version": 10,
+      "source_updated_at": "2026-12-10T09:52:06.133+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986221",
+      "version": 12,
+      "source_updated_at": "2026-12-09T17:04:45.989+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986292",
+      "version": 10,
+      "source_updated_at": "2026-12-22T10:26:13.769+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986499",
+      "version": 2,
+      "source_updated_at": "2026-12-11T10:11:17.031+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986505",
+      "version": 7,
+      "source_updated_at": "2026-12-16T17:32:39.677+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986783",
+      "version": 2,
+      "source_updated_at": "2026-12-16T15:50:32.391+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986870",
+      "version": 4,
+      "source_updated_at": "2026-12-21T09:18:48.808+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110987001",
+      "version": 1,
+      "source_updated_at": "2026-12-18T18:17:49.779+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116162566",
+      "version": 5,
+      "source_updated_at": "2026-12-21T11:34:05.632+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116162603",
+      "version": 5,
+      "source_updated_at": "2026-12-25T14:00:38.289+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116163622",
+      "version": 2,
+      "source_updated_at": "2026-12-24T16:52:53.930+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "85858739",
+      "version": 22,
+      "source_updated_at": "2026-11-27T11:24:41.572+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "67243116",
+      "version": 15,
+      "source_updated_at": "2025-11-26T16:35:19.332+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "60523863",
+      "version": 24,
+      "source_updated_at": "2025-09-10T16:55:48.376+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "110986006",
+      "version": 10,
+      "source_updated_at": "2026-12-24T11:34:03.378+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "67244886",
+      "version": 1,
+      "source_updated_at": "2026-01-23T17:58:15.299+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "85860329",
+      "version": 19,
+      "source_updated_at": "2026-12-08T15:35:04.644+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "85853137",
+      "version": 90,
+      "source_updated_at": "2026-08-25T16:40:13.042+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "85856118",
+      "version": 16,
+      "source_updated_at": "2026-11-23T11:29:06.101+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "85858382",
+      "version": 16,
+      "source_updated_at": "2026-10-21T14:07:49.229+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "85860343",
+      "version": 18,
+      "source_updated_at": "2026-11-19T15:06:41.427+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "110985995",
+      "version": 20,
+      "source_updated_at": "2026-12-18T18:02:52.066+07:00",
+      "empty": false,
+      "truncated": true
+    }
+  ],
+  "gaps": {
+    "truncated_pages": [
+      "110986845",
+      "116163468",
+      "110986053",
+      "85858739",
+      "67243116",
+      "60523863",
+      "110986006",
+      "67244886",
+      "85860329",
+      "85853137",
+      "85856118",
+      "85858382",
+      "85860343",
+      "110985995"
+    ],
+    "empty_pages": [
+      "85860577",
+      "85860950",
+      "110985436",
+      "110985979"
+    ],
+    "truncated_issue": "FSLP-2068"
+  },
+  "watermark": {
+    "before": "2026-11-27T08:02:33.316Z",
+    "after": "2026-11-27T08:02:33.316Z",
+    "reason": "incomplete source extraction"
+  },
+  "pending_pages_remaining": 12,
+  "validation": {
+    "json": true,
+    "unique_node_ids": true,
+    "valid_edge_endpoints": true,
+    "deduplicated_edges": true,
+    "baseline_nodes_preserved": true,
+    "baseline_edges_preserved": true
+  },
+  "graph": {
+    "before_nodes": 2235,
+    "before_edges": 1421,
+    "nodes": 2247,
+    "edges": 1426,
+    "revision": "2026-12-28T02:10:46.057Z"
+  },
+  "catalog_count": 1497,
+  "deployment": {
+    "status": "pending post-commit verification"
+  }
+}

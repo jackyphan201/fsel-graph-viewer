@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:51:53.214Z",
+  "updated_at": "2026-12-28T02:10:46.057Z",
   "successful_scan_watermark": "2026-11-27T08:02:33.316Z",
   "initial_baseline": "2026-10-20T00:00:00+07:00",
   "connector_timezone": "unconfirmed",
@@ -1532,6 +1532,36 @@
       "page_version": 2,
       "evidence": "source-read",
       "source": "Jira FSLP-2533 directly links Confluence 116163622; task scope compared with page v2"
+    },
+    {
+      "jira_key": "FSLP-2542",
+      "page_id": "116162603",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2542 directly links Confluence 116162603; implementation scope compared with page v5"
+    },
+    {
+      "jira_key": "FSLP-2543",
+      "page_id": "116162603",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2543 directly links Confluence 116162603; implementation scope compared with page v5"
+    },
+    {
+      "jira_key": "FSLP-2544",
+      "page_id": "116162603",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2544 directly links Confluence 116162603; implementation scope compared with page v5"
+    },
+    {
+      "jira_key": "FSLP-798",
+      "page_id": "110986803",
+      "evidence": "source-read",
+      "source": "Jira FSLP-798 directly links Confluence 110986803; implementation scope compared with page v2"
+    },
+    {
+      "jira_key": "FSLP-1696",
+      "page_id": "110986872",
+      "evidence": "source-read",
+      "source": "Jira FSLP-1696 directly links Confluence 110986872; implementation scope compared with page v6"
     }
   ],
   "pending_pages": [
@@ -1584,21 +1614,9 @@
       "verification": "pending source linkage"
     },
     {
-      "id": "110986803",
-      "title": "[FSEL CAMPUS] Cập nhật các thay đổi trong thông tin giáo viên FSEL CAMPUS",
-      "version": 2,
-      "verification": "pending source linkage"
-    },
-    {
       "id": "110986845",
       "title": "[LMS Admin] Quy trình phúc tra, khiếu nại kết quả thi, lịch sử sửa điểm và nhật ký lượt làm bài",
       "version": 3,
-      "verification": "pending source linkage"
-    },
-    {
-      "id": "110986872",
-      "title": "[LMS Campus] Giới hạn tua Video theo điểm Video của Lesson liền trước",
-      "version": 6,
       "verification": "pending source linkage"
     },
     {
@@ -3132,7 +3150,17 @@
     "FSLP-996",
     "FSLP-997",
     "FSLP-998",
-    "FSLP-999"
+    "FSLP-999",
+    "FSLP-2538",
+    "FSLP-2539",
+    "FSLP-2541",
+    "FSLP-2540",
+    "FSLP-2542",
+    "FSLP-2543",
+    "FSLP-2544",
+    "FSLP-2545",
+    "FSLP-2546",
+    "FSLP-798"
   ],
   "seen_page_ids": [
     "110985219",
@@ -3205,7 +3233,7 @@
     "FSEL-8508 and FSEL-8583 are references in new pages, not evidence that those issues implement the pages.",
     "Source extraction incomplete: Confluence pages 85858739, 67243116, 60523863, 110986053, 110986006, 67244886, 85860329, 85853137, 85856118, 85858382, 85860343, 110985995, 110986845, 116163468; Jira FSLP-2068 description truncated. Watermark retained; independently verified pairs published.",
     "4 original pending pages have empty extracted bodies; pending candidates retained.",
-    "2026-12-27: Jira/Confluence searches and 14 pending page reads denied HTTP 403; watermark and graph retained."
+    "2026-12-28: Source access restored; both searches fully paginated. Watermark retained because source bodies remain truncated/empty. See automation/runs/2026-12-28T02-10-46Z.json"
   ],
   "backfill": {
     "from": "2026-10-20T00:00:00+07:00",
@@ -3220,12 +3248,13 @@
       "LFD"
     ]
   },
-  "last_run": "automation/runs/2026-12-27T04-51-53Z.json",
+  "last_run": "automation/runs/2026-12-28T02-10-46Z.json",
   "last_scan_attempt": {
-    "started_at": "2026-12-27T04:51:53.214Z",
-    "status": "blocked_source_access",
-    "report": "automation/runs/2026-12-27T04-51-53Z.json",
-    "jira_complete": false,
-    "confluence_complete": false
+    "started_at": "2026-12-28T02:10:46.057Z",
+    "status": "partial_source_extraction",
+    "report": "automation/runs/2026-12-28T02-10-46Z.json",
+    "jira_complete": true,
+    "confluence_complete": true,
+    "watermark_advanced": false
   }
 }
