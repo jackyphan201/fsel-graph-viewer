@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T02:10:46.057Z",
+  "updated_at": "2026-12-29T02:13:32.552Z",
   "successful_scan_watermark": "2026-11-27T08:02:33.316Z",
   "initial_baseline": "2026-10-20T00:00:00+07:00",
   "connector_timezone": "unconfirmed",
@@ -1562,6 +1562,42 @@
       "page_id": "110986872",
       "evidence": "source-read",
       "source": "Jira FSLP-1696 directly links Confluence 110986872; implementation scope compared with page v6"
+    },
+    {
+      "jira_key": "FSLP-2548",
+      "page_id": "110986292",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2548 directly links Confluence 110986292; implementation scope compared with page v10"
+    },
+    {
+      "jira_key": "FSLP-2549",
+      "page_id": "110986292",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2549 directly links Confluence 110986292; implementation scope compared with page v10"
+    },
+    {
+      "jira_key": "FSLP-2550",
+      "page_id": "110986292",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2550 directly links Confluence 110986292; implementation scope compared with page v10"
+    },
+    {
+      "jira_key": "FSLP-2552",
+      "page_id": "110986803",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2552 directly links Confluence 110986803; implementation scope compared with page v3"
+    },
+    {
+      "jira_key": "FSLP-2553",
+      "page_id": "110986803",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2553 directly links Confluence 110986803; implementation scope compared with page v3"
+    },
+    {
+      "jira_key": "FSLP-2551",
+      "page_id": "110986803",
+      "evidence": "source-read",
+      "source": "Jira FSLP-2551 directly links Confluence 110986803; implementation scope compared with page v3"
     }
   ],
   "pending_pages": [
@@ -1616,7 +1652,7 @@
     {
       "id": "110986845",
       "title": "[LMS Admin] Quy trình phúc tra, khiếu nại kết quả thi, lịch sử sửa điểm và nhật ký lượt làm bài",
-      "version": 3,
+      "version": 4,
       "verification": "pending source linkage"
     },
     {
@@ -3160,7 +3196,24 @@
     "FSLP-2544",
     "FSLP-2545",
     "FSLP-2546",
-    "FSLP-798"
+    "FSLP-798",
+    "FSLP-2547",
+    "FSLP-2548",
+    "FSLP-2549",
+    "FSLP-2550",
+    "FSLP-2552",
+    "FSLP-2553",
+    "FSLP-2551",
+    "FSLP-2554",
+    "FSLP-2555",
+    "FSLP-2556",
+    "FSLP-2557",
+    "FSLP-2558",
+    "FSLP-2559",
+    "FSLP-2560",
+    "FSLP-2561",
+    "FSLP-2562",
+    "FSLP-2563"
   ],
   "seen_page_ids": [
     "110985219",
@@ -3248,11 +3301,11 @@
       "LFD"
     ]
   },
-  "last_run": "automation/runs/2026-12-28T02-10-46Z.json",
+  "last_run": "automation/runs/2026-12-29T02-13-32Z.json",
   "last_scan_attempt": {
-    "started_at": "2026-12-28T02:10:46.057Z",
+    "started_at": "2026-12-29T02:13:32.552Z",
     "status": "partial_source_extraction",
-    "report": "automation/runs/2026-12-28T02-10-46Z.json",
+    "report": "automation/runs/2026-12-29T02-13-32Z.json",
     "jira_complete": true,
     "confluence_complete": true,
     "watermark_advanced": false

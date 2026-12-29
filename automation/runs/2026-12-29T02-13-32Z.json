@@ -1,0 +1,306 @@
+{
+  "started_at": "2026-12-29T02:13:32.552Z",
+  "status": "partial_source_extraction",
+  "queries": {
+    "jira": "project IN (FSEL,FHI,FSLP) AND created >= \"2026-11-26 00:00\" ORDER BY created ASC",
+    "confluence": "type = page AND space IN (\"FD\", \"LFD\") AND created >= \"2026-11-26 00:00\" ORDER BY created ASC",
+    "upper_bound": "2026-12-29T02:13:32.552Z",
+    "overlap": "more than 24 hours; connector timezone unconfirmed"
+  },
+  "pagination": {
+    "jira": {
+      "complete": true,
+      "pages": 16,
+      "records": 752
+    },
+    "confluence": {
+      "complete": true,
+      "pages": 1,
+      "records": 20
+    },
+    "pending_reverse_search": {
+      "complete": true,
+      "records": 5
+    }
+  },
+  "new_issue_keys": [
+    "FSLP-2547",
+    "FSLP-2548",
+    "FSLP-2549",
+    "FSLP-2550",
+    "FSLP-2552",
+    "FSLP-2553",
+    "FSLP-2551",
+    "FSLP-2554",
+    "FSLP-2555",
+    "FSLP-2556",
+    "FSLP-2557",
+    "FSLP-2558",
+    "FSLP-2559",
+    "FSLP-2560",
+    "FSLP-2561",
+    "FSLP-2562",
+    "FSLP-2563"
+  ],
+  "verified_pairs_added": [
+    {
+      "jira_key": "FSLP-2548",
+      "page_id": "110986292"
+    },
+    {
+      "jira_key": "FSLP-2549",
+      "page_id": "110986292"
+    },
+    {
+      "jira_key": "FSLP-2550",
+      "page_id": "110986292"
+    },
+    {
+      "jira_key": "FSLP-2552",
+      "page_id": "110986803"
+    },
+    {
+      "jira_key": "FSLP-2553",
+      "page_id": "110986803"
+    },
+    {
+      "jira_key": "FSLP-2551",
+      "page_id": "110986803"
+    }
+  ],
+  "source_reads": [
+    {
+      "page_id": "110986053",
+      "version": 12,
+      "source_updated_at": "2026-12-17T14:41:07.233+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "110986078",
+      "version": 2,
+      "source_updated_at": "2026-12-11T10:35:50.198+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986213",
+      "version": 10,
+      "source_updated_at": "2026-12-10T09:52:06.133+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986221",
+      "version": 14,
+      "source_updated_at": "2026-12-29T08:45:48.779+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986292",
+      "version": 10,
+      "source_updated_at": "2026-12-22T10:26:13.769+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986468",
+      "version": 7,
+      "source_updated_at": "2026-12-08T15:07:26.050+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986499",
+      "version": 2,
+      "source_updated_at": "2026-12-11T10:11:17.031+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986505",
+      "version": 7,
+      "source_updated_at": "2026-12-16T17:32:39.677+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986783",
+      "version": 2,
+      "source_updated_at": "2026-12-16T15:50:32.391+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986803",
+      "version": 3,
+      "source_updated_at": "2026-12-29T08:59:45.624+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986845",
+      "version": 4,
+      "source_updated_at": "2026-12-28T13:59:41.741+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "110986870",
+      "version": 4,
+      "source_updated_at": "2026-12-21T09:18:48.808+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110986872",
+      "version": 6,
+      "source_updated_at": "2026-12-21T09:49:31.147+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "110987001",
+      "version": 1,
+      "source_updated_at": "2026-12-18T18:17:49.779+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116162566",
+      "version": 5,
+      "source_updated_at": "2026-12-21T11:34:05.632+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116162603",
+      "version": 5,
+      "source_updated_at": "2026-12-25T14:00:38.289+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116163437",
+      "version": 3,
+      "source_updated_at": "2026-12-24T16:22:12.141+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116163452",
+      "version": 1,
+      "source_updated_at": "2026-12-23T14:17:52.342+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "116163468",
+      "version": 2,
+      "source_updated_at": "2026-12-23T17:48:42.402+07:00",
+      "empty": false,
+      "truncated": true
+    },
+    {
+      "page_id": "116163622",
+      "version": 2,
+      "source_updated_at": "2026-12-24T16:52:53.930+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "85860577",
+      "version": 1,
+      "source_updated_at": "2026-10-23T14:59:38.335+07:00",
+      "empty": true,
+      "truncated": false
+    },
+    {
+      "page_id": "85860579",
+      "version": 4,
+      "source_updated_at": "2026-10-23T17:27:24.759+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "85860915",
+      "version": 8,
+      "source_updated_at": "2026-11-09T16:37:59.482+07:00",
+      "empty": false,
+      "truncated": false
+    },
+    {
+      "page_id": "85860950",
+      "version": 1,
+      "source_updated_at": "2026-11-02T17:56:09.976+07:00",
+      "empty": true,
+      "truncated": false
+    },
+    {
+      "page_id": "110985436",
+      "version": 1,
+      "source_updated_at": "2026-11-06T20:42:05.744+07:00",
+      "empty": true,
+      "truncated": false
+    },
+    {
+      "page_id": "110985979",
+      "version": 1,
+      "source_updated_at": "2026-11-20T20:02:27.674+07:00",
+      "empty": true,
+      "truncated": false
+    },
+    {
+      "page_id": "110986036",
+      "version": 3,
+      "source_updated_at": "2026-12-01T09:23:44.138+07:00",
+      "empty": false,
+      "truncated": false
+    }
+  ],
+  "reference_only": [
+    {
+      "page_id": "85860915",
+      "jira_keys": [
+        "FSLP-1792",
+        "FSLP-1999",
+        "FSLP-1998",
+        "FSLP-2000",
+        "FSLP-2001"
+      ],
+      "reason": "Different question type; related document only, no implementation edge"
+    }
+  ],
+  "gaps": [
+    "FSEL-8508 and FSEL-8583 are references in new pages, not evidence that those issues implement the pages.",
+    "Source extraction incomplete: Confluence pages 85858739, 67243116, 60523863, 110986053, 110986006, 67244886, 85860329, 85853137, 85856118, 85858382, 85860343, 110985995, 110986845, 116163468; Jira FSLP-2068 description truncated. Watermark retained; independently verified pairs published.",
+    "4 original pending pages have empty extracted bodies; pending candidates retained.",
+    "2026-12-28: Source access restored; both searches fully paginated. Watermark retained because source bodies remain truncated/empty. See automation/runs/2026-12-28T02-10-46Z.json"
+  ],
+  "watermark": {
+    "before": "2026-11-27T08:02:33.316Z",
+    "after": "2026-11-27T08:02:33.316Z",
+    "reason": "incomplete source extraction; historical gaps retained"
+  },
+  "pending_pages_remaining": 12,
+  "validation": {
+    "json": true,
+    "unique_node_ids": true,
+    "valid_edge_endpoints": true,
+    "deduplicated_edges": true,
+    "baseline_nodes_preserved": true,
+    "baseline_edges_preserved": true
+  },
+  "graph": {
+    "before_nodes": 2247,
+    "before_edges": 1426,
+    "nodes": 2264,
+    "edges": 1432,
+    "revision": "2026-12-29T02:13:32.552Z"
+  },
+  "catalog_count": 1514,
+  "deployment": {
+    "status": "pending"
+  }
+}
