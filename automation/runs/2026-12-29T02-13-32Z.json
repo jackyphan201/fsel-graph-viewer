@@ -301,6 +301,26 @@
   },
   "catalog_count": 1514,
   "deployment": {
-    "status": "pending"
-  }
+    "id": 52431628522,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "fb1c502cf30ea9e04f3da271ca868e7b3b97c66f",
+    "verified_at": "2026-12-29T02:16:54.129Z",
+    "checks": [
+      {
+        "url": "https://jackyphan201.github.io/fsel-graph-viewer/",
+        "status": 200
+      },
+      {
+        "url": "https://jackyphan201.github.io/fsel-graph-viewer/data/graph.json",
+        "status": 200,
+        "revision": "2026-12-29T02:13:32.552Z",
+        "nodes": 2264,
+        "edges": 1432,
+        "blob_sha": "b8b00b970a588bd8be13a912bc6599f71cd9f79e"
+      }
+    ],
+    "raw_graph_matches_canonical": true
+  },
+  "scan_commit": "fb1c502cf30ea9e04f3da271ca868e7b3b97c66f"
 }
