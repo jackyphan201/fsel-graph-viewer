@@ -133,9 +133,18 @@
     "nodes": 2293,
     "edges": 1434,
     "added_nodes": 29,
-    "added_edges": 2
+    "added_edges": 2,
+    "duplicate_edges": 0
   },
   "deployment": {
-    "status": "pending"
+    "status": "success",
+    "run_id": 52663895299,
+    "commit": "fa9e3f0278a1c98f36059ab52800743a4b4e8867",
+    "url": "https://github.com/jackyphan201/fsel-graph-viewer/actions/runs/52663895299",
+    "verified_at": "2026-12-30T02:36:47.634Z",
+    "public_graph_matches": true,
+    "graph_blob_sha": "86ea4ddaa7c76f3493107b96f0d4fe3d8c15a4d8",
+    "index_http_status": 200,
+    "verification": "Raw HTTP payload Git blob SHA equals committed blob; Scrapling normalized some label/title strings."
   }
 }
