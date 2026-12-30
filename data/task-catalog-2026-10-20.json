@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:13:32.552Z",
+  "generated_at": "2026-12-30T02:25:19.215Z",
   "scope": {
     "from": "2026-10-20T00:00:00+07:00",
     "scanned_through": "2026-11-26T11:30:00+07:00",
@@ -15881,6 +15881,267 @@
       "created": "2026-12-29T09:12:07.000+0700",
       "source_updated_at": "2026-12-29T09:12:32.000+0700",
       "observed_at": "2026-12-29T02:13:32.552Z"
+    },
+    {
+      "key": "FSLP-2564",
+      "title": "[LMS Admin][FE] Bộ lọc theo đề thi đang bị duplicate api khi lọc dữ liệu",
+      "status": "Ready for Testing",
+      "issue_type": "Bug",
+      "created": "2026-12-29T09:18:08.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2564",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2565",
+      "title": "[Testing] [BE] [LMS Admin] Báo cáo luyện đề - Popup lịch sử làm bài và file Excel không hiện tên đề thi",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T09:19:43.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2565",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2566",
+      "title": "[Production] [Mobile] [Sentry] String: serverDefined",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T09:51:17.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2566",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2567",
+      "title": "[Production] [Mobile] [Sentry] DioException [connection error]: The connection errored: Can't assign requested …",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T09:51:52.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2567",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2568",
+      "title": "[BE] [Testing] Tính năng khóa và mở khóa thủ công cho user chưa hoạt động",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T09:56:45.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2568",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2569",
+      "title": "[FE] [Testing] Tính năng khóa và mở khóa thủ công cho user chưa hoạt động",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T10:10:11.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2569",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2570",
+      "title": "[BE] [Testing] Chưa có tính năng cảnh báo vượt max đúng yêu cầu",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T10:14:19.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2570",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2571",
+      "title": "[FE] [Testing] Chưa có tính năng cảnh báo vượt max đúng yêu cầu",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T10:17:37.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2571",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2572",
+      "title": "[BE] [Testing] Chưa trả về đúng màu cho các trạng trái vượt max or vượt ngưỡng",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T10:26:34.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2572",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2576",
+      "title": "[LCMS][Tester] Cập nhật rule tên phân mục",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:47:23.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2576",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2575",
+      "title": "[LCMS][FE] Cập nhật rule tên phân mục",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:47:23.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2575",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2574",
+      "title": "[LCMS][BE] Cập nhật rule tên phân mục",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:47:23.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2574",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2577",
+      "title": "[LMS][BE] Cập nhật màn chặn hiển thị tại màn Home và Progress cho học sinh thuộc Campus",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:47:24.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2577",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2578",
+      "title": "[LMS][FE] Cập nhật màn chặn hiển thị tại màn Home và Progress cho học sinh thuộc Campus",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:47:25.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2578",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2579",
+      "title": "[LMS][Mob] Cập nhật màn chặn hiển thị tại màn Home và Progress cho học sinh thuộc Campus",
+      "status": "Done",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:47:25.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2579",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2580",
+      "title": "[LMS][Tester] Cập nhật màn chặn hiển thị tại màn Home và Progress cho học sinh thuộc Campus",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:47:26.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2580",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2581",
+      "title": "[FSEL CAMPUS][BE] Chặn đổi giáo trình dưới BE",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:52:23.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2581",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2582",
+      "title": "[FSEL CAMPUS][Tester] Chặn đổi giáo trình dưới BE",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T10:52:23.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2582",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2584",
+      "title": "[Production] [FE] [LMS] Bài viết đã đủ số từ nhưng không nộp được",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T14:26:50.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2584",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2586",
+      "title": "[LMS][BE] Cập nhật model AI",
+      "status": "Ready for Development",
+      "issue_type": "Technical Story",
+      "created": "2026-12-29T14:47:20.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2586",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2587",
+      "title": "[LMS][BE] Cập nhật model AI",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T16:37:24.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2587",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2588",
+      "title": "[LMS][Tester] Cập nhật model AI",
+      "status": "Open",
+      "issue_type": "Task",
+      "created": "2026-12-29T16:37:24.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2588",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2589",
+      "title": "[Testing] [Mobile] [LMS] Luyện đề VSTEP - Số lượt làm ở đề đang làm dở thấp hơn web 1 lượt",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T17:12:36.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2589",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2591",
+      "title": "[Testing] [FE] [LMS Admin Campus] Nhập điểm thi bên ngoài - Lỗi sửa điểm, import file, tên kỹ năng, giao diện",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T17:59:27.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2591",
+      "document_link_verified": true
+    },
+    {
+      "key": "FSLP-2592",
+      "title": "[Testing] [BE] [LMS Admin Campus] Nhập điểm thi bên ngoài - Sai tổng số học sinh, giờ nộp bài, câu cảnh báo import",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T17:59:27.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2592",
+      "document_link_verified": true
+    },
+    {
+      "key": "FSLP-2593",
+      "title": "[Testing] [BE] [LMS Admin] Báo cáo luyện đề - File Excel xuất ra không hiện tên đơn vị, ghi \"Đơn vị: -\"",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T18:40:31.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2593",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2594",
+      "title": "[Testing] [BE] [LMS Admin] Báo cáo luyện đề - Admin FSEL bị 403 khi lấy danh sách lớp, bộ lọc Lớp học rỗng",
+      "status": "Ready for Development",
+      "issue_type": "Bug",
+      "created": "2026-12-29T18:40:32.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2594",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2595",
+      "title": "[Production] [Mobile] Short answer: đang tải bản ghi âm lên mà bấm X thì văng khỏi bài, AI không nhận diện được giọng nói thì không tải lên được",
+      "status": "In Progress",
+      "issue_type": "Bug",
+      "created": "2026-12-29T19:52:04.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2595",
+      "document_link_verified": false
+    },
+    {
+      "key": "FSLP-2596",
+      "title": "[Production] [Mobile] Class Forum: bài viết ô ly mất chữ ở các hàng viết thêm",
+      "status": "In Progress",
+      "issue_type": "Bug",
+      "created": "2026-12-29T20:27:28.000+0700",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2596",
+      "document_link_verified": false
     }
   ]
 }

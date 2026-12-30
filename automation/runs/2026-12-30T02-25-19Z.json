@@ -1,0 +1,141 @@
+{
+  "started_at": "2026-12-30T02:25:19.215Z",
+  "finished_at": "2026-12-30T02:34:00.683Z",
+  "status": "partial_source_extraction",
+  "scan": {
+    "lower_bound": "2026-11-26 00:00",
+    "upper_checkpoint": "2026-12-30T02:25:19.215Z",
+    "connector_timezone": "unconfirmed",
+    "jira": {
+      "query": "project IN (FSEL,FHI,FSLP) AND created >= \"2026-11-26 00:00\" ORDER BY created ASC",
+      "pages": 16,
+      "total": 783,
+      "complete": true
+    },
+    "confluence": {
+      "query": "type = page AND space IN (\"FD\", \"LFD\") AND created >= \"2026-11-26 00:00\" ORDER BY created ASC",
+      "pages": 1,
+      "total": 20,
+      "complete": true
+    }
+  },
+  "new_issue_keys": [
+    "FSLP-2564",
+    "FSLP-2565",
+    "FSLP-2566",
+    "FSLP-2567",
+    "FSLP-2568",
+    "FSLP-2569",
+    "FSLP-2570",
+    "FSLP-2571",
+    "FSLP-2572",
+    "FSLP-2576",
+    "FSLP-2575",
+    "FSLP-2574",
+    "FSLP-2577",
+    "FSLP-2578",
+    "FSLP-2579",
+    "FSLP-2580",
+    "FSLP-2581",
+    "FSLP-2582",
+    "FSLP-2583",
+    "FSLP-2584",
+    "FSLP-2586",
+    "FSLP-2587",
+    "FSLP-2588",
+    "FSLP-2589",
+    "FSLP-2590",
+    "FSLP-2591",
+    "FSLP-2592",
+    "FSLP-2593",
+    "FSLP-2594",
+    "FSLP-2595",
+    "FSLP-2596"
+  ],
+  "added_nodes": [
+    "FSLP-2564",
+    "FSLP-2565",
+    "FSLP-2566",
+    "FSLP-2567",
+    "FSLP-2568",
+    "FSLP-2569",
+    "FSLP-2570",
+    "FSLP-2571",
+    "FSLP-2572",
+    "FSLP-2576",
+    "FSLP-2575",
+    "FSLP-2574",
+    "FSLP-2577",
+    "FSLP-2578",
+    "FSLP-2579",
+    "FSLP-2580",
+    "FSLP-2581",
+    "FSLP-2582",
+    "FSLP-2584",
+    "FSLP-2586",
+    "FSLP-2587",
+    "FSLP-2588",
+    "FSLP-2589",
+    "FSLP-2591",
+    "FSLP-2592",
+    "FSLP-2593",
+    "FSLP-2594",
+    "FSLP-2595",
+    "FSLP-2596"
+  ],
+  "verified_pairs_added": [
+    {
+      "jira_key": "FSLP-2591",
+      "page_id": "85860329",
+      "page_version": 20,
+      "evidence": "source-read",
+      "source": "Jira FSLP-2591 directly links Confluence 85860329; external-exam score correction/import bug scope compared with page v20. Page extraction truncated; linkage verified from available scope only, no full revision consistency claim."
+    },
+    {
+      "jira_key": "FSLP-2592",
+      "page_id": "85860329",
+      "page_version": 20,
+      "evidence": "source-read",
+      "source": "Jira FSLP-2592 directly links Confluence 85860329; external-exam score correction/import bug scope compared with page v20. Page extraction truncated; linkage verified from available scope only, no full revision consistency claim."
+    }
+  ],
+  "pending_issues": [
+    "FSLP-2583",
+    "FSLP-2590"
+  ],
+  "pending_pages_reread": [
+    "85860577",
+    "85860579",
+    "85860915",
+    "85860950",
+    "110985436",
+    "110985979",
+    "110986036",
+    "110986468",
+    "110986845",
+    "116163437",
+    "116163452",
+    "116163468"
+  ],
+  "pending_pages_retained": 12,
+  "gaps": [
+    "Four pending page bodies still empty; 110986053, 110986845, 116163468 and 85860329 still truncated at content_limit 15000.",
+    "FSLP-2583 and FSLP-2590 have insufficient product scope evidence; retained as pending issues.",
+    "Pending page issue mentions FSLP-879/FSLP-886/FSLP-1697 do not establish implementation linkage.",
+    "New bugs without direct Wiki key/link not linked by title similarity."
+  ],
+  "watermark_before": "2026-11-27T08:02:33.316Z",
+  "watermark_after": "2026-11-27T08:02:33.316Z",
+  "validation": {
+    "unique_node_ids": true,
+    "edge_endpoints": true,
+    "baseline_preserved": true,
+    "nodes": 2293,
+    "edges": 1434,
+    "added_nodes": 29,
+    "added_edges": 2
+  },
+  "deployment": {
+    "status": "pending"
+  }
+}

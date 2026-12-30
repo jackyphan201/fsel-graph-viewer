@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:13:32.552Z",
+  "updated_at": "2026-12-30T02:25:19.215Z",
   "successful_scan_watermark": "2026-11-27T08:02:33.316Z",
   "initial_baseline": "2026-10-20T00:00:00+07:00",
   "connector_timezone": "unconfirmed",
@@ -1598,6 +1598,20 @@
       "page_id": "110986803",
       "evidence": "source-read",
       "source": "Jira FSLP-2551 directly links Confluence 110986803; implementation scope compared with page v3"
+    },
+    {
+      "jira_key": "FSLP-2591",
+      "page_id": "85860329",
+      "page_version": 20,
+      "evidence": "source-read",
+      "source": "Jira FSLP-2591 directly links Confluence 85860329; external-exam score correction/import bug scope compared with page v20. Page extraction truncated; linkage verified from available scope only, no full revision consistency claim."
+    },
+    {
+      "jira_key": "FSLP-2592",
+      "page_id": "85860329",
+      "page_version": 20,
+      "evidence": "source-read",
+      "source": "Jira FSLP-2592 directly links Confluence 85860329; external-exam score correction/import bug scope compared with page v20. Page extraction truncated; linkage verified from available scope only, no full revision consistency claim."
     }
   ],
   "pending_pages": [
@@ -3213,7 +3227,38 @@
     "FSLP-2560",
     "FSLP-2561",
     "FSLP-2562",
-    "FSLP-2563"
+    "FSLP-2563",
+    "FSLP-2564",
+    "FSLP-2565",
+    "FSLP-2566",
+    "FSLP-2567",
+    "FSLP-2568",
+    "FSLP-2569",
+    "FSLP-2570",
+    "FSLP-2571",
+    "FSLP-2572",
+    "FSLP-2576",
+    "FSLP-2575",
+    "FSLP-2574",
+    "FSLP-2577",
+    "FSLP-2578",
+    "FSLP-2579",
+    "FSLP-2580",
+    "FSLP-2581",
+    "FSLP-2582",
+    "FSLP-2583",
+    "FSLP-2584",
+    "FSLP-2586",
+    "FSLP-2587",
+    "FSLP-2588",
+    "FSLP-2589",
+    "FSLP-2590",
+    "FSLP-2591",
+    "FSLP-2592",
+    "FSLP-2593",
+    "FSLP-2594",
+    "FSLP-2595",
+    "FSLP-2596"
   ],
   "seen_page_ids": [
     "110985219",
@@ -3301,13 +3346,25 @@
       "LFD"
     ]
   },
-  "last_run": "automation/runs/2026-12-29T02-13-32Z.json",
+  "last_run": "automation/runs/2026-12-30T02-25-19Z.json",
   "last_scan_attempt": {
-    "started_at": "2026-12-29T02:13:32.552Z",
+    "started_at": "2026-12-30T02:25:19.215Z",
     "status": "partial_source_extraction",
-    "report": "automation/runs/2026-12-29T02-13-32Z.json",
+    "report": "automation/runs/2026-12-30T02-25-19Z.json",
     "jira_complete": true,
     "confluence_complete": true,
     "watermark_advanced": false
-  }
+  },
+  "pending_issues": [
+    {
+      "key": "FSLP-2583",
+      "reason": "Source read; FSEL product scope not sufficiently established from textual source; retained for follow-up",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2583"
+    },
+    {
+      "key": "FSLP-2590",
+      "reason": "Source read; FSEL product scope not sufficiently established from textual source; retained for follow-up",
+      "url": "https://jira.fsel.edu.vn/browse/FSLP-2590"
+    }
+  ]
 }
